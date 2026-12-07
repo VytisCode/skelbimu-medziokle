@@ -1,34 +1,7 @@
 {
- "atnaujinta": "2026-12-03T07:05Z",
- "pastaba": "12-03: peržiūrėta ~285 ES akcijų (11-30–12-03). Atmesta dėl maržos: Sonos Roam 2 122 € vs varle 157 €; Logitech MX Master 3S 70 € vs Elesen 100 €; Bosch GWS 9-125 S 59 € vs varle 100 € (sunkus, siuntimas). Proxy neveikia (401), mydealz DE nerenkamas.",
- "progos": [
-  {
-   "preke": "Apple AirTag (2-oji karta) 4 vnt. pakuotė",
-   "busena": "tikrinti",
-   "balas": 7,
-   "pirkimas": {
-    "parduotuve": "Amazon (per preisjaeger.at)",
-    "salis": "AT/DE",
-    "kaina": 76.01,
-    "siuntimas_lt": 6,
-    "siuntimas_pastaba": "prielaida ~6 €; patikrink Amazon domeną ir ar siunčia į LT",
-    "nuoroda": "https://www.preisjaeger.at/deals/apple-airtag-2-generation-4er-pack-zum-bestpreis-373816",
-    "kaina_orig": ""
-   },
-   "lt": [
-    {
-     "saltinis": "Varle.lt – AirTag 2nd gen 4 pack",
-     "kaina": 131.99,
-     "nuoroda": "https://www.varle.lt/telefonu-laikikliai/apple-airtag-2nd-gen-4-pack--51670455.html"
-    }
-   ],
-   "pardavimo_kaina": 112,
-   "pelnas": 23,
-   "roi": 28,
-   "kodel": "Varle 4 vnt. pakuotė – 132 €, Amazon – 76 €. Lengva, populiari; galima parduoti ir po vieną.",
-   "rizika": "Tik viena LT kaina (topocentras/pigu nepasiekiami). Akcija gali greit baigtis; Amazon domenas ir siuntimas į LT nepatvirtinti."
-  }
- ],
+ "atnaujinta": "2026-12-07T07:00Z",
+ "pastaba": "12-07: peržiūrėta 300 ES akcijų (12-03–12-06). Atmesta dėl maržos: Sony WH-1000XM5 179 € vs varle 238 € (pelnas ~2 €); B&W Px7 S2e 167 € (alza) vs varle 260 € (pelnas ~30 €, bet ROI ~17 %); Beats Solo Buds 52 € vs Elesen 90 € (pelnas ~12 €). AirTag 2 (12-01) išimta – pasenusi. Proxy neveikia (401), mydealz DE nerenkamas.",
+ "progos": [],
  "asmeniniai": [
   {
    "preke": "Yamaha XJ6 Naked vėjo stiklas (skaidrus/tamsintas)",
@@ -39,7 +12,7 @@
     "kaina": 50,
     "nuoroda": "https://www.kleinanzeigen.de/s-anzeige/yamaha-xj6-fz8-windschild/3498934372-306-5326"
    },
-   "pastaba": "12-03: naujų ≤50 € radinių nėra. Kandidatas lieka: 50 € + siuntimas (~10–15 €), tinkamumas XJ6 N nepatvirtintas. Originalus Yamaha XJ6 (09-) fly screen NAUJAS – 130 €."
+   "pastaba": "12-07: naujų ≤50 € radinių nėra. Kandidatas lieka: 50 € + siuntimas, tinkamumas XJ6 N nepatvirtintas. Originalus Yamaha XJ6 (09-) fly screen NAUJAS – 130 €."
   }
  ]
 }

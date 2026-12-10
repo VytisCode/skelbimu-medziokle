@@ -1,7 +1,39 @@
 {
- "atnaujinta": "2026-12-07T07:00Z",
- "pastaba": "12-07: peržiūrėta 300 ES akcijų (12-03–12-06). Atmesta dėl maržos: Sony WH-1000XM5 179 € vs varle 238 € (pelnas ~2 €); B&W Px7 S2e 167 € (alza) vs varle 260 € (pelnas ~30 €, bet ROI ~17 %); Beats Solo Buds 52 € vs Elesen 90 € (pelnas ~12 €). AirTag 2 (12-01) išimta – pasenusi. Proxy neveikia (401), mydealz DE nerenkamas.",
- "progos": [],
+ "atnaujinta": "2026-12-10T07:00Z",
+ "pastaba": "12-10: peržiūrėta ~290 ES akcijų (12-07–12-09). Atmesta: Sony WF-1000XM6 200 € vs Elesen 230 €; Soundcore Liberty 4 Pro 70 € vs varle 90 €; Beats Solo Buds 52 € vs 90 € (pelnas ~12 €). Proxy neveikia (401), mydealz DE nerenkamas.",
+ "progos": [
+  {
+   "preke": "Ray-Ban Meta Gen 2 Headliner išmanieji akiniai (juodi blizgūs)",
+   "busena": "tikrinti",
+   "balas": 6,
+   "pirkimas": {
+    "parduotuve": "Amazon.fr (per dealabs)",
+    "salis": "FR",
+    "kaina": 264.25,
+    "siuntimas_lt": 8,
+    "siuntimas_pastaba": "prielaida ~8 €; patikrink, ar Amazon.fr siunčia akinius į LT",
+    "nuoroda": "https://www.dealabs.com/bons-plans/ray-ban-meta-gen-2-headliner-lunettes-connectees-ia-noir-brillant-camera-12-mp-video-3k-ultra-hd-commande-oreilles-libres-batterie-8h-3480961",
+    "kaina_orig": ""
+   },
+   "lt": [
+    {
+     "saltinis": "Varle.lt – Ray-Ban Meta Wayfarer Gen 2 (didelis dydis)",
+     "kaina": 449.03,
+     "nuoroda": "https://www.varle.lt/ismanieji-akiniai/"
+    },
+    {
+     "saltinis": "Varle.lt – Ray-Ban Meta Wayfarer Gen 2 (standartinis)",
+     "kaina": 579.99,
+     "nuoroda": "https://www.varle.lt/ismanieji-akiniai/ismanieji-akiniai-rayban-meta-wayfarer-gen-2-juodi--52347444.html"
+    }
+   ],
+   "pardavimo_kaina": 382,
+   "pelnas": 87,
+   "roi": 32,
+   "kodel": "LT Gen 2 akiniai kainuoja 449–580 €, Amazon.fr – 264 €. Didelis skirtumas, nes LT pasiūla menka.",
+   "rizika": "LT kainos – Wayfarer, ne Headliner rėmelis (Headliner LT nerasta). Tik vienas LT pardavėjas. 264 € = beveik visas kapitalas; brangus daiktas Vinted gali parduoti lėtai. Siuntimas į LT nepatvirtintas."
+  }
+ ],
  "asmeniniai": [
   {
    "preke": "Yamaha XJ6 Naked vėjo stiklas (skaidrus/tamsintas)",
@@ -12,7 +44,7 @@
     "kaina": 50,
     "nuoroda": "https://www.kleinanzeigen.de/s-anzeige/yamaha-xj6-fz8-windschild/3498934372-306-5326"
    },
-   "pastaba": "12-07: naujų ≤50 € radinių nėra. Kandidatas lieka: 50 € + siuntimas, tinkamumas XJ6 N nepatvirtintas. Originalus Yamaha XJ6 (09-) fly screen NAUJAS – 130 €."
+   "pastaba": "12-10: naujų ≤50 € radinių nėra. Kandidatas lieka: 50 € + siuntimas, tinkamumas XJ6 N nepatvirtintas."
   }
  ]
 }

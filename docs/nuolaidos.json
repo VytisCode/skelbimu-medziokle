@@ -1,5 +1,5 @@
 {
- "atnaujinta": "2026-12-16T15:21Z",
+ "atnaujinta": "2026-12-17T10:56Z",
  "saltiniai": {
   "DE": {
    "url": "https://www.mydealz.de/rss/hot",
@@ -28,6 +28,789 @@
   }
  },
  "akcijos": [
+  {
+   "salis": "PL",
+   "pavadinimas": "212° - DEATH STRANDING DIRECTOR'S CUT (Xbox Series X|S / PC) z Xbox Islandia za 30.75 zł - 937 ISK",
+   "kaina_eur": 7.24,
+   "parduotuve": "Xbox",
+   "nuoroda": "https://www.pepper.pl/promocje/death-stranding-directors-cut-xbox-series-xs-pc-z-xbox-islandia-1416817?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=death-stranding-directors-cut-xbox-series-xs-pc-z-xbox-islandia-1416817",
+   "data": "2026-12-17T10:50Z",
+   "aprasymas": "30,75zł - Xbox     W przyszłości, tajemnicze wydarzenie znane jako Death Stranding otworzyło przejście między żywymi a umarłymi, prowadząc groteskowe stworzenia z zaświatów do ..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "208° - Prince of Persia: The Lost Crown - Complete Edition - xbox",
+   "kaina_eur": 8.47,
+   "parduotuve": "Xbox",
+   "nuoroda": "https://www.pepper.pl/promocje/prince-of-persia-the-lost-crown-complete-edition-xbox-1416901?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prince-of-persia-the-lost-crown-complete-edition-xbox-1416901",
+   "data": "2026-12-17T10:50Z",
+   "aprasymas": "35,99zł - Xbox      -80% - Najniższa cena w historii!  (wg gg.deals)   Ostatnio miałem kupować po 39, a tu taka niespodzianka - bez kombinowania z ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "181° - Xiaomi TV F 32 2026",
+   "kaina_eur": 109.0,
+   "parduotuve": "Mi",
+   "nuoroda": "https://www.chollometro.com/ofertas/xiaomi-tv-f-32-2026-2120580?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=xiaomi-tv-f-32-2026-2120580",
+   "data": "2026-12-17T10:50Z",
+   "aprasymas": "109€ - Mi    • Resolución HD de 1366 × 768 • Profundidad de color de 16,7 millones de colores • Frecuencia de actualización de 60 Hz • Ángulo de visión de 178..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "204° - PARKSIDE Akumulatorowa lampa robocza LED z zaciskiem PLKLA 20-Li A1, 20V (bez akumulatora i ładowarki",
+   "kaina_eur": 16.24,
+   "parduotuve": "Lidl",
+   "nuoroda": "https://www.pepper.pl/promocje/parkside-akumulatorowa-lampa-robocza-led-z-zaciskiem-plkla-20-li-a1-20v-bez-akumulatora-i-ladowarki-1416885?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=parkside-akumulatorowa-lampa-robocza-led-z-zaciskiem-plkla-20-li-a1-20v-bez-akumulatora-i-ladowarki-1416885",
+   "data": "2026-12-17T10:49Z",
+   "aprasymas": "69zł - Lidl     PARKSIDE®   Akumulatorowa lampa robocza LED z zaciskiem PLKLA 20-Li A1, 20V (be..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "111° - interrupteur Intelligent SONOFF Zigbee ZBMINIR2 - Fonctionne Avec Alexa, Google Home",
+   "kaina_eur": 9.96,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.dealabs.com/bons-plans/sonoff-zigbee-interrupteur-intelligent-zbminir2-fonctionne-avec-alexa-google-home-3486937?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sonoff-zigbee-interrupteur-intelligent-zbminir2-fonctionne-avec-alexa-google-home-3486937",
+   "data": "2026-12-17T10:48Z",
+   "aprasymas": "9,96€ - Amazon     Prix le plus bas de ces 30 derniers jours    À propos de ce produit    Contrôle intelligent : le ZBMINIR2 est un interrupte..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "198° - Dr. Beckmann - Jabón quitamanchas (100 g, 3 unidades)",
+   "kaina_eur": 3.98,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/dr-beckmann-jabon-quitamanchas-100-g-3-unidades-2120557?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dr-beckmann-jabon-quitamanchas-100-g-3-unidades-2120557",
+   "data": "2026-12-17T10:44Z",
+   "aprasymas": "3,98€ - Amazon       Jabón quitamanchas adecuado para todo tipo de colores y textiles, incluyendo tapicería y alfombras.    Fórmula de fiel de origen natural ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "200° - Juego Ps5 Nba 2k27",
+   "kaina_eur": 23.85,
+   "parduotuve": "Electronica Barata",
+   "nuoroda": "https://www.chollometro.com/ofertas/juego-ps5-nba-2k27-2120417?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=juego-ps5-nba-2k27-2120417",
+   "data": "2026-12-17T10:43Z",
+   "aprasymas": "23,85€ - Electronica Barata     ¡Pedazo de chollazo el que nos deja hoy Electrónica Barata para PlayStation 5! Puedes llevarte el juego físico NBA 2K27 (Edición EU) por 28,80 € en total en ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "197° - Corsair Void v2 Auriculares Inalámbricos para Juegos – Blanco Bluetooth, Dolby Atmos, Batería 70 Horas, Doble Banda, Carga Rápida",
+   "kaina_eur": 74.37,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/corsair-void-v2-auriculares-inalambricos-para-juegos-blanco-bluetooth-dolby-atmos-bateria-70-horas-doble-banda-carga-rapida-2120542?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=corsair-void-v2-auriculares-inalambricos-para-juegos-blanco-bluetooth-dolby-atmos-bateria-70-horas-doble-banda-carga-rapida-2120542",
+   "data": "2026-12-17T10:41Z",
+   "aprasymas": "74,37€ - Amazon       Auriculares gaming inalámbricos de 2,4 GHz con Bluetooth: Disfruta de audio inalámbrico de baja latencia a 2,4 GHz para gaming o conéctalos mediante ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "209° - Death Stranding: Director's Cut, It Takes Two, A Way Out, Prince of Persia, Titanfall, Mass Effect",
+   "kaina_eur": 6.4,
+   "parduotuve": "Xbox",
+   "nuoroda": "https://www.chollometro.com/ofertas/death-stranding-directors-cut-2120195?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=death-stranding-directors-cut-2120195",
+   "data": "2026-12-17T10:38Z",
+   "aprasymas": "6,40€ - Xbox     El legendario creador de videojuegos Hideo Kojima nos ofrece una experiencia que desafía a todos los géneros y que, ahora, se amplía con este DIRECTOR’S CUT ..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "103° - Cuissard Long de Vélo à Bretelles Perf 20 - Taille S",
+   "kaina_eur": 29.99,
+   "parduotuve": "Intersport",
+   "nuoroda": "https://www.dealabs.com/bons-plans/cuissard-long-de-velo-a-bretelles-homme-perf-20-3486960?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=cuissard-long-de-velo-a-bretelles-homme-perf-20-3486960",
+   "data": "2026-12-17T10:36Z",
+   "aprasymas": "29,99€ - Intersport    Cuissard long de vélo à bretelles homme Perf 20 bleu marine  Déperlant, Respirant Fond de collant bi-élastiquemulti-densité pour plus de confort<..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "119° - Boitier PC NOX Xtreme Hummer Glock - Semitower ATX, 4 ventilateurs 120mm Préinstallés, USB-C & USB 3.0, Blanc",
+   "kaina_eur": 60.2,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.dealabs.com/bons-plans/boitier-hummer-glock-wh-3487210?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boitier-hummer-glock-wh-3487210",
+   "data": "2026-12-17T10:32Z",
+   "aprasymas": "60,20€ - Amazon    Une baisse de 30 euros, en ces périodes, pas négligeable. Boitier en Verre trempé panoramique sans cadre Panneau modulaire positionnable Espace p..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "232° - Pañales Dodot Sensitive o Bebé seco 148/176 pañales",
+   "kaina_eur": 34.99,
+   "parduotuve": "Miravia",
+   "nuoroda": "https://www.chollometro.com/ofertas/panales-dodot-sensitive-o-bebe-seco-148176-panales-2120391?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=panales-dodot-sensitive-o-bebe-seco-148176-panales-2120391",
+   "data": "2026-12-17T10:31Z",
+   "aprasymas": "34,99€ - Miravia     Buen precio con envío gratuito para estos packs de pañales de estas dos gamas de Dodot, Sensitive y Bebé seco. En talla 3 aunque hay otras tallas para elegir..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "201° - Quercetti Moon Balance Soft Eco Bloques Construccion Niños 2 Años Juego de Equilibrio con Base Luna Oscilante y 14 Bloques Blandos",
+   "kaina_eur": 5.54,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/quercetti-moon-balance-soft-eco-bloques-construccion-ninos-2-anos-juego-de-equilibrio-con-base-luna-oscilante-y-14-bloques-blandos-2120517?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=quercetti-moon-balance-soft-eco-bloques-construccion-ninos-2-anos-juego-de-equilibrio-con-base-luna-oscilante-y-14-bloques-blandos-2120517",
+   "data": "2026-12-17T10:29Z",
+   "aprasymas": "5,54€ - Amazon    PARA PEQUEÑOS EXPLORADORES - Moon Balance Soft es un juego de bloques construccion niños ideal para pequeños de 2 años y más que empiezan a descubrir el equilib..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "196° - Eucerin pH5 Oleogel de ducha (400 ml), aceite limpiador corporal con aceites naturales | piel seca y sensible",
+   "kaina_eur": 7.54,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/eucerin-ph5-oleogel-de-ducha-400-ml-aceite-limpiador-corporal-con-aceites-naturales-piel-seca-y-sensible-2111100?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=eucerin-ph5-oleogel-de-ducha-400-ml-aceite-limpiador-corporal-con-aceites-naturales-piel-seca-y-sensible-2111100",
+   "data": "2026-12-17T10:29Z",
+   "aprasymas": "7,54€ - Amazon       Limpia y nutre – El aceite corporal hidratante, apto para uso diario y lavados frecuentes, limpia y nutre suavemente la piel y le aporta bienestar al..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "121° - A.O.T. 3 sur PS5 et Nintendo Switch 2",
+   "kaina_eur": 46.99,
+   "parduotuve": "Cdiscount",
+   "nuoroda": "https://www.dealabs.com/bons-plans/aot-3-sur-ps5-et-switch-2-3487576?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=aot-3-sur-ps5-et-switch-2-3487576",
+   "data": "2026-12-17T10:28Z",
+   "aprasymas": "46,99€ - Cdiscount     Lien Switch 2 : <a href=\"https://www.cdiscount.com/jeux-pc-video-console/nintendo-switch/a-o-t-3-jeu-nintendo-switch-2/f-10328-5060327538537.html\" target=\"_b..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "239° - Little Live Pets - Sleepy Puppy, mascota interactiva para niños, perrito de juguete realista",
+   "kaina_eur": 29.99,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/little-live-pets-sleepy-puppy-mascota-interactiva-para-ninos-perrito-de-juguete-realista-2120499?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=little-live-pets-sleepy-puppy-mascota-interactiva-para-ninos-perrito-de-juguete-realista-2120499",
+   "data": "2026-12-17T10:28Z",
+   "aprasymas": "29,99€ - Amazon       Una mascota interactiva de peluche que habla y reacciona contigo como si se tratase de un perrito de verdad    Un juguete con 6 modos de ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "201° - Fantasy Flight Games | Arkham Horror 3ª Edición | Juego de Mesa Cooperativo",
+   "kaina_eur": 47.99,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/fantasy-flight-games-arkham-horror-3a-edicion-juego-de-mesa-cooperativo-2120534?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fantasy-flight-games-arkham-horror-3a-edicion-juego-de-mesa-cooperativo-2120534",
+   "data": "2026-12-17T10:28Z",
+   "aprasymas": "47,99€ - Amazon     El juego de mesa cooperativo de terror lovecraftiano. Es 1926 y una sombra oscura crece sobre Arkham: encarna a uno de los 12 investigadores, reúne pistas, d..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "201° - Botella termo El Corte Inglés ECI Se Viste de Rosa (Diferentes Colores)",
+   "kaina_eur": 2.0,
+   "parduotuve": "El Corte Inglés",
+   "nuoroda": "https://www.chollometro.com/ofertas/botella-termo-el-corte-ingles-eci-se-viste-de-rosa-diferentes-colores-2120186?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=botella-termo-el-corte-ingles-eci-se-viste-de-rosa-diferentes-colores-2120186",
+   "data": "2026-12-17T10:27Z",
+   "aprasymas": "2€ - El Corte Inglés    La botella termo de El Corte Inglés está diseñada para mantener las bebidas frías o calientes durante un período prolongado. Está fabricada en acero inoxidable ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "188° - Fiambrera Térmica El Corte Inglés ECI Se Viste de Rosa",
+   "kaina_eur": 2.0,
+   "parduotuve": "El Corte Inglés",
+   "nuoroda": "https://www.chollometro.com/ofertas/fiambrera-termica-el-corte-ingles-eci-se-viste-de-rosa-2120184?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fiambrera-termica-el-corte-ingles-eci-se-viste-de-rosa-2120184",
+   "data": "2026-12-17T10:26Z",
+   "aprasymas": "2€ - El Corte Inglés    La fiambrera térmica de El Corte Inglés es un recipiente rectangular diseñado para el uso diario, ideal para transportar alimentos al trabajo o en excursiones. ..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "341° - PC Portable 13\" Apple MacBook Neo Apple A18 Pro - 8Go Apple GPU SSD 256Go",
+   "kaina_eur": 569.0,
+   "parduotuve": "PcComponentes",
+   "nuoroda": "https://www.dealabs.com/bons-plans/apple-macbook-neo-13-apple-a18-pro-8go-apple-gpu-ssd-256go-3487916?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=apple-macbook-neo-13-apple-a18-pro-8go-apple-gpu-ssd-256go-3487916",
+   "data": "2026-12-17T10:20Z",
+   "aprasymas": "569€ - PcComponentes    • Poids inférieur à 1,3 kg • Châssis en aluminium, magnésium ou fibre de carbone  Le plus remarquable Ultra léger et compact, 1,23 kg É..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "216° - Victorinox Swiss Classic Navaja Plegable de Picnic, Filo Dentado, 11 cm. Negro o violeta",
+   "kaina_eur": 15.4,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/victorinox-swiss-classic-navaja-plegable-de-picnic-filo-dentado-11-cm-negro-o-violeta-2119904?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=victorinox-swiss-classic-navaja-plegable-de-picnic-filo-dentado-11-cm-negro-o-violeta-2119904",
+   "data": "2026-12-17T10:20Z",
+   "aprasymas": "15,40€ - Amazon    CUCHILLO DE PICNIC SWISS CLASSIC: Este versátil cuchillo plegable dentado puede utilizarse para cortar y pelar frutas y verduras en la cocina, así como para rec..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "128° - Flexible de Douche Grohe VitalioFlex Trend - 2m, Finition de Haute Qualité",
+   "kaina_eur": 19.0,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.dealabs.com/bons-plans/grohe-vitalioflex-trend-flexible-de-douche-2m-finition-de-haute-qualite-3487764?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=grohe-vitalioflex-trend-flexible-de-douche-2m-finition-de-haute-qualite-3487764",
+   "data": "2026-12-17T10:16Z",
+   "aprasymas": "19€ - Amazon       Raccord universel - grâce à son filetage standard un demi-pouce, il s'adapte aux douchettes et raccords de robinetterie courants, sans adaptateur sup..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "224° - Munich Break 54 Zapatillas Hombre.",
+   "kaina_eur": 35.0,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/munich-break-54-zapatillas-hombre-2119654?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=munich-break-54-zapatillas-hombre-2119654",
+   "data": "2026-12-17T10:12Z",
+   "aprasymas": "35€ - Amazon     Buen precio para esta zapatilla casual Munich Break 54 para hombre. Tallas 38, 41, 42, 44, 45.   Las  zapatillas Munich Break 54 para hombre..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "115° - Gonfleur de pneus Stone Reef avec manomètre pour compresseur (vendeur tiers)",
+   "kaina_eur": 14.99,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.dealabs.com/bons-plans/stone-reef-gonfleur-pneus-avec-manometre-pour-compresseur-3487050?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=stone-reef-gonfleur-pneus-avec-manometre-pour-compresseur-3487050",
+   "data": "2026-12-17T10:10Z",
+   "aprasymas": "14,99€ - Amazon    Très bon prix !    MANOMÈTRE BAR ET PSI - Le cadran du gonfleur affiche la pression sur une échelle allant jusqu’à 12 bar.  POUR COMPRESS..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "244° - Dynafit Ultra 50 trail running multicolor hombre - Tallas 44, 44,5, 45 y 46",
+   "kaina_eur": 63.9,
+   "parduotuve": "Privé by Zalando",
+   "nuoroda": "https://www.chollometro.com/ofertas/dynafit-ultra-50-trail-running-multicolor-hombre-tallas-44-445-45-y-46-2120238?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dynafit-ultra-50-trail-running-multicolor-hombre-tallas-44-445-45-y-46-2120238",
+   "data": "2026-12-17T10:09Z",
+   "aprasymas": "63,90€ - Privé by Zalando     Las Dynafit Ultra 50 de trail running bajan de 160 € a 63,90 € en Zalando Privé, un 60 % de descuento sobre el precio original.  PUNTOS CLAVE  - Mo..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "125° - [Dès 30€ d'Achat] Flacon d'1,6L de Lessive Cycle Court Dr. Beckmann (Via 12,99€ en Bon d'Achat)",
+   "kaina_eur": 30.0,
+   "parduotuve": "Carrefour",
+   "nuoroda": "https://www.dealabs.com/bons-plans/lessive-cycle-court-dr-beckmann-16l-50-lavages-via-1399eur-en-bon-dachat-des-30eur-dachats-supplementaires-3487749?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lessive-cycle-court-dr-beckmann-16l-50-lavages-via-1399eur-en-bon-dachat-des-30eur-dachats-supplementaires-3487749",
+   "data": "2026-12-17T10:08Z",
+   "aprasymas": "Carrefour    Encore du 100% remboursés !! (angel)   De la lessive Cycle Court !  Disponible uniquement le 29 décembre ! 8)   <a href=\"https://w..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "304° - Scotch Cinta Adhesiva Transparente - 8 rollos - 19mm x 33m - Cinta Adhesiva para Uso General para el Colegio, el Hogar y la Oficina",
+   "kaina_eur": 2.69,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/scotch-cinta-adhesiva-transparente-8-rollos-19mm-x-33m-cinta-adhesiva-para-uso-general-para-el-colegio-el-hogar-y-la-oficina-2120472?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=scotch-cinta-adhesiva-transparente-8-rollos-19mm-x-33m-cinta-adhesiva-para-uso-general-para-el-colegio-el-hogar-y-la-oficina-2120472",
+   "data": "2026-12-17T10:06Z",
+   "aprasymas": "2,69€ - Amazon    Scotch Cinta Adhesiva Transparente - 8 rollos - 19mm x 33m - Cinta Adhesiva para Uso General para el Colegio, el Hogar y la Oficina  La  cinta adh..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "189° - Lego Star Wars 75406 La Navette de Commandement de Kylo Ren (Sélection de magasins)",
+   "kaina_eur": 34.99,
+   "parduotuve": "King Jouet",
+   "nuoroda": "https://www.dealabs.com/bons-plans/lego-75406-star-wars-la-navette-de-commandement-de-kylo-ren-3487875?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-75406-star-wars-la-navette-de-commandement-de-kylo-ren-3487875",
+   "data": "2026-12-17T10:04Z",
+   "aprasymas": "34,99€ - King Jouet     Non disponible en ligne, mais disponibles dans la majorité des magasins king jouet Set exclusif à l'enseigne king jouet"
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "112° - Montre à quartz en cuir Timberland",
+   "kaina_eur": 39.9,
+   "parduotuve": "Showroomprivé",
+   "nuoroda": "https://www.dealabs.com/bons-plans/montre-chronographe-timberland-3486403?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=montre-chronographe-timberland-3486403",
+   "data": "2026-12-17T10:04Z",
+   "aprasymas": "39,90€ - Showroomprivé    Montre à quartz.  Lunette crantée.  Bracelet en cuir avec logo.  Fermeture par boucle ardillon.  Etanchéité : 3 ATM/30 m..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "128° - MATTEL Hot Wheels Geschenkset 3 Stück sortiert bei Pagro/Libro",
+   "kaina_eur": 4.5,
+   "parduotuve": "Pagro / Libro",
+   "nuoroda": "https://www.preisjaeger.at/deals/mattel-hot-wheels-geschenkset-3-stuck-sortiert-bei-pagrolibro-374569?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mattel-hot-wheels-geschenkset-3-stuck-sortiert-bei-pagrolibro-374569",
+   "data": "2026-12-17T10:03Z",
+   "aprasymas": "4,50€ - Pagro / Libro     Das  MATTEL Hot Wheels Geschenkset 3 Stück sortiert  gibt es aktuell um 4,5 statt 8,99 Euro bei Pagro/Libro:   Produktmerkmale</st..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "289° - Apple MacBook Pro 16 M5 Max (18+32) 36GB/2TB Srebrny | Lantre - Allegro.pl (Raty 30x0%)",
+   "kaina_eur": 4131.68,
+   "parduotuve": "Allegro",
+   "nuoroda": "https://www.pepper.pl/promocje/apple-macbook-pro-16-m5-max-1832-36gb2tb-srebrny-lantre-allegropl-raty-30x0-1416883?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=apple-macbook-pro-16-m5-max-1832-36gb2tb-srebrny-lantre-allegropl-raty-30x0-1416883",
+   "data": "2026-12-17T09:59Z",
+   "aprasymas": "17 559,65zł - Allegro     W niezłej cenie na allegro z polskiej dystrybucji od Lantre MacBook Pro 16\" M5 Max.  Dodatkowo możliwe raty 0% (585,32 zł x 30)    Appl..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "127° - Tablette 11\" Xiaomi Redmi Pad 2 - 4 Go RAM, 128 Go, écran 2,5K 90 Hz, 9000 mAh, Version Globale",
+   "kaina_eur": 158.2,
+   "parduotuve": "AliExpress",
+   "nuoroda": "https://www.dealabs.com/bons-plans/tablette-11-xiaomi-redmi-pad-2-version-globale-wifi-4-go-ram-128-go-ecran-25k-90-hz-9000-mah-3486639?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tablette-11-xiaomi-redmi-pad-2-version-globale-wifi-4-go-ram-128-go-ecran-25k-90-hz-9000-mah-3486639",
+   "data": "2026-12-17T09:59Z",
+   "aprasymas": "158,20€ - AliExpress     Belle tablette 11 pouces à petit prix : la  Xiaomi Redmi Pad 2 en Version Globale , expédiée depuis la France par la boutique officielle (Marq..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "276° - Gra Star Wars Outlaws (PS5, Xbox Series X) plus Steelbook za 2 gr w Empik (online, aplikacja)",
+   "kaina_eur": 12.68,
+   "parduotuve": "Empik",
+   "nuoroda": "https://www.pepper.pl/promocje/gra-star-wars-outlaws-ps5-xbox-series-x-plus-steelbook-za-2-gr-w-empik-onlone-aplikacja-1416485?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gra-star-wars-outlaws-ps5-xbox-series-x-plus-steelbook-za-2-gr-w-empik-onlone-aplikacja-1416485",
+   "data": "2026-12-17T09:57Z",
+   "aprasymas": "53,91zł - Empik      Steelbook Star Wars: Outlaws za 2 gr przy zakupie gry Star Wars: Outlaws   Okres obowiązywania Promocji: od 16.12.2026r. do 03.01.2027 r..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "372° - Aceite de oliva virgen extra Maestros de Hojiblanca 5 l.",
+   "kaina_eur": 15.95,
+   "parduotuve": "Carrefour",
+   "nuoroda": "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-5-l-2120470?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-5-l-2120470",
+   "data": "2026-12-17T09:54Z",
+   "aprasymas": "15,95€ - Carrefour        Desde hoy y hasta el 20 de diciembre, si compráis desde la APP os saldrá la garrafa de aceite VO Hojiblanca por 15,99 euros."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "187° - Mr. Wonderful - Carpeta con anillas y folios Wonder - Soñando y creando - Carpeta con 4 Anillas, Goma Elástica",
+   "kaina_eur": 8.97,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/mr-wonderful-carpeta-con-anillas-y-folios-wonder-sonando-y-creando-carpeta-con-4-anillas-goma-elastica-2120334?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mr-wonderful-carpeta-con-anillas-y-folios-wonder-sonando-y-creando-carpeta-con-4-anillas-goma-elastica-2120334",
+   "data": "2026-12-17T09:51Z",
+   "aprasymas": "8,97€ - Amazon    Mr. Wonderful - Carpeta con anillas y folios Wonder - Soñando y creando - Carpeta con 4 Anillas, Goma Elástica y Protección Antirayaduras - Incluye Recambio de ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "291° - Crunchyroll (FAN, MEGAFAN)",
+   "kaina_eur": 2.99,
+   "parduotuve": "Crunchyroll",
+   "nuoroda": "https://www.chollometro.com/ofertas/crunchyroll-fan-megafan-2120476?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=crunchyroll-fan-megafan-2120476",
+   "data": "2026-12-17T09:51Z",
+   "aprasymas": "2,99€ - Crunchyroll     Crunchyroll tiene una promoción especial para nuevos clientes en España: disfruta de  4 meses de Premium con descuentos de hasta el 53% , acce..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "240° - Pack 3 Camisetas Tommy Hilfiger UM0UM03379 para Hombre (Gris/Negro/Blanco | Tallas S y XXL)",
+   "kaina_eur": 26.49,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/pack-3-camisetas-tommy-hilfiger-um0um03379-para-hombre-grisnegroblanco-tallas-s-y-xxl-2120318?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=pack-3-camisetas-tommy-hilfiger-um0um03379-para-hombre-grisnegroblanco-tallas-s-y-xxl-2120318",
+   "data": "2026-12-17T09:50Z",
+   "aprasymas": "26,49€ - Amazon     Pack de 3 camisetas básicas de manga corta  Tommy Hilfiger (ref. UM0UM03379)  en color Multi (Gris Jaspeado, Negro y Blanco) rebajado a <stron..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "205° - Sillón UDSBJERG tela beis/roble",
+   "kaina_eur": 55.0,
+   "parduotuve": "JYSK",
+   "nuoroda": "https://www.chollometro.com/ofertas/sillon-udsbjerg-tela-beisroble-2120365?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sillon-udsbjerg-tela-beisroble-2120365",
+   "data": "2026-12-17T09:49Z",
+   "aprasymas": "55€ - JYSK    Buena rebaja en JYSK para el sillón UDSBJERG en acabado tela beis y patas de roble, que baja hasta los 55,00€ por unidad.  ✨ Detalles del producto<br ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "269° - Amazon Basics Paraguas compacto de viaje automático, resistente al viento, con sistema de ventilación antiviento",
+   "kaina_eur": 10.49,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/amazon-basics-paraguas-compacto-de-viaje-automatico-resistente-al-viento-con-sistema-de-ventilacion-antiviento-2120330?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-basics-paraguas-compacto-de-viaje-automatico-resistente-al-viento-con-sistema-de-ventilacion-antiviento-2120330",
+   "data": "2026-12-17T09:43Z",
+   "aprasymas": "10,49€ - Amazon    Amazon Basics Paraguas compacto de viaje automático, resistente al viento, con sistema de ventilación antiviento  El  Amazon Basics Paraguas compa..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "264° - Zapatillas Asics FUJISPEED 4 (Tallas 35.5, 36, 44 y 46.5)",
+   "kaina_eur": 40.0,
+   "parduotuve": "ASICS",
+   "nuoroda": "https://www.chollometro.com/ofertas/zapatillas-asics-fujispeed-4-tallas-355-36-44-y-465-2120223?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zapatillas-asics-fujispeed-4-tallas-355-36-44-y-465-2120223",
+   "data": "2026-12-17T09:41Z",
+   "aprasymas": "40€ - ASICS    Tallas disponibles   La zapatilla de trail running FUJISPEED 4 se ha concebido para que puedas recorrer los senderos a la máxima velocidad. Presenta u..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "230° - Armaf Club de Nuit Urban Man Elixir Eau de Parfum 105 ml.",
+   "kaina_eur": 22.3,
+   "parduotuve": "Miravia",
+   "nuoroda": "https://www.chollometro.com/ofertas/armaf-club-de-nuit-urban-man-elixir-eau-de-parfum-105-ml-2118561?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=armaf-club-de-nuit-urban-man-elixir-eau-de-parfum-105-ml-2118561",
+   "data": "2026-12-17T09:37Z",
+   "aprasymas": "22,30€ - Miravia      Armaf Club De Nuit Urban Man Elixir es un Eau de Parfum masculino de 105 ml  con vaporizador y una pirámide amaderada, cítrica y especiada. S..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "156° - PC de Bureau PcCom Lite - AMD Ryzen 5 8400F, 16 Go de RAM, 1 To de SSD, RX 9060 XT, Windows 11 Home",
+   "kaina_eur": 1281.87,
+   "parduotuve": "PcComponentes",
+   "nuoroda": "https://www.dealabs.com/bons-plans/pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660",
+   "data": "2026-12-17T09:29Z",
+   "aprasymas": "1 281,87€ - PcComponentes    • Processeur AMD Ryzen 5 8400F • 16 Go de mémoire ddr5 • SSD de 1 To • Carte graphique RX 9060 XT 16go • Windows 11 Home"
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "312° - Filety z pstrąga Marinero 170g, cena przy zakupie 2szt.",
+   "kaina_eur": 1.41,
+   "parduotuve": "Biedronka",
+   "nuoroda": "https://www.pepper.pl/promocje/filety-z-pstraga-marinero-170g-cena-przy-zakupie-2szt-1416858?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=filety-z-pstraga-marinero-170g-cena-przy-zakupie-2szt-1416858",
+   "data": "2026-12-17T09:26Z",
+   "aprasymas": "5,99zł - Biedronka    Filety z pstrąga Marinero 170g,  cena przy zakupie 2 sztuk Biedronka  w sosie musztardowo-miodowym z koperkiem  w sosie pomidorowym z w..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "255° - Maldita Roma (Trilogía del Ascenso). Santiago Posteguillo. Ebook kindle",
+   "kaina_eur": 5.39,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/maldita-roma-trilogia-del-ascenso-santiago-posteguillo-ebook-kindle-2120290?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=maldita-roma-trilogia-del-ascenso-santiago-posteguillo-ebook-kindle-2120290",
+   "data": "2026-12-17T09:25Z",
+   "aprasymas": "5,39€ - Amazon    Libro 2 de 3.  LA LEYENDA CONTINÚA.   Tras el éxito monumental de    Roma soy yo   , la sag..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "273° - Murdoku. 80 zabójczych łamigłówek - książka, gra logiczna",
+   "kaina_eur": 5.39,
+   "parduotuve": "InPost",
+   "nuoroda": "https://www.pepper.pl/promocje/murdoku-80-zabojczych-lamiglowek-ksiazka-gra-logiczna-1416899?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=murdoku-80-zabojczych-lamiglowek-ksiazka-gra-logiczna-1416899",
+   "data": "2026-12-17T09:24Z",
+   "aprasymas": "22,89zł - InPost     „Murdoku. 80 zabójczych łamigłówek” to propozycja dla każdego, kto ceni intelektualne wyzwania i marzy o wcieleniu się w rolę detektywa. To unikalne połączen..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "146° - Dead Space Édition Digitale Deluxe sur Xbox Series X|S (Dématérialisé)",
+   "kaina_eur": 8.99,
+   "parduotuve": "Xbox Store",
+   "nuoroda": "https://www.dealabs.com/bons-plans/dead-space-edition-digitale-deluxe-sur-xbox-series-xs-dematerialise-3487600?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dead-space-edition-digitale-deluxe-sur-xbox-series-xs-dematerialise-3487600",
+   "data": "2026-12-17T09:23Z",
+   "aprasymas": "8,99€ - Xbox Store     Dead Space Édition Digitale Deluxe sur Xbox Series X|S, en version dématérialisée, vendue sur le Xbox Store.  C'est le remake du survival horror de scie..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "151° - A Way Out sur Xbox One & Series X|S (Dématérialisé)",
+   "kaina_eur": 2.99,
+   "parduotuve": "Xbox Store",
+   "nuoroda": "https://www.dealabs.com/bons-plans/a-way-out-sur-xbox-one-series-xs-dematerialise-3487637?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=a-way-out-sur-xbox-one-series-xs-dematerialise-3487637",
+   "data": "2026-12-17T09:21Z",
+   "aprasymas": "2,99€ - Xbox Store     Un jeu qu'on ne peut pas lancer tout seul, ça vous tente ? A Way Out est une aventure de prison à deux : chaque joueur contrôle Leo ou Vincent, deux détenus ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "279° - Vuelos directos desde 7€ para empezar viajando en 2027",
+   "kaina_eur": 7.0,
+   "parduotuve": "ViajerosPiratas",
+   "nuoroda": "https://www.chollometro.com/ofertas/vuelos-directos-desde-7eur-para-empezar-viajando-en-2027-2120128?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=vuelos-directos-desde-7eur-para-empezar-viajando-en-2027-2120128",
+   "data": "2026-12-17T09:19Z",
+   "aprasymas": "7€ - ViajerosPiratas    ¿Y si este año los Reyes Magos nos regalan una escapada? ✨  Me encanta la idea de empezar el año descubriendo nuevos rincones del mundo. Desayunar ju..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "158° - Control Ultimate Edition sur Xbox One & Series X|S (Dématérialisé)",
+   "kaina_eur": 3.99,
+   "parduotuve": "Xbox Store",
+   "nuoroda": "https://www.dealabs.com/bons-plans/control-ultimate-edition-sur-xbox-one-series-xs-dematerialise-3487668?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=control-ultimate-edition-sur-xbox-one-series-xs-dematerialise-3487668",
+   "data": "2026-12-17T09:18Z",
+   "aprasymas": "3,99€ - Xbox Store     Control Ultimate Edition est un jeu d'action-aventure à la troisième personne, proposé en version dématérialisée sur le Xbox Store. Une présence maléfique a ..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "259° - Pokemon Charmander - Peluche Oficial de 20 cm",
+   "kaina_eur": 14.9,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.chollometro.com/ofertas/pokemon-charmander-peluche-oficial-de-20-cm-2120373?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=pokemon-charmander-peluche-oficial-de-20-cm-2120373",
+   "data": "2026-12-17T09:14Z",
+   "aprasymas": "14,90€ - Amazon     ¡Hazte con uno de los Pokémon más queridos de la primera generación!   Este peluche oficial de Charmander es perfecto para los fans de Pokémon y colecc..."
+  },
+  {
+   "salis": "ES",
+   "pavadinimas": "341° - Tales of Berseria Remastered Switch (SP)",
+   "kaina_eur": 19.95,
+   "parduotuve": "TodoConsolas",
+   "nuoroda": "https://www.chollometro.com/ofertas/tales-of-berseria-remastered-switch-sp-2120445?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tales-of-berseria-remastered-switch-sp-2120445",
+   "data": "2026-12-17T09:14Z",
+   "aprasymas": "19,95€ - TodoConsolas      Revive la historia de Velvet Crowe en la edición remasterizada del JRPG de acción Tales of Berseria   Disfruta de unas mecánicas de comb..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "128° - Tales of Arise Beyond The Dawn Edition sur Nintendo Switch 2 (via 14,4€ sur la carte - sélection de magasins)",
+   "kaina_eur": 14.4,
+   "parduotuve": "E.Leclerc",
+   "nuoroda": "https://www.dealabs.com/bons-plans/tales-of-arise-beyond-the-dawn-edition-sur-nintendo-switch-2-via-144eur-sur-la-carte-selection-de-magasins-3486953?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tales-of-arise-beyond-the-dawn-edition-sur-nintendo-switch-2-via-144eur-sur-la-carte-selection-de-magasins-3486953",
+   "data": "2026-12-17T09:13Z",
+   "aprasymas": "23,32€ - E.Leclerc     Tales of Arise Beyond The Dawn Edition sur Nintendo Switch 2, un J-RPG de Bandai Namco qu'on trouve chez E.Leclerc.  L'histoire se passe sur Dahna, une ..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "230° - Google Pixel 10a Farbe Obsidian mit 128 GB ohne SIMlock",
+   "kaina_eur": 356.99,
+   "parduotuve": "yesss!",
+   "nuoroda": "https://www.preisjaeger.at/deals/google-pixel-10a-obsidian-mit-128-gb-ohne-simlock-374568?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=google-pixel-10a-obsidian-mit-128-gb-ohne-simlock-374568",
+   "data": "2026-12-17T09:05Z",
+   "aprasymas": "356,99€ - yesss!     Yesss verkauft das Google Pixel 10a mit 128 GB in der Farbe Obsidian um 349€. Dazu muss man mindestens ein Monat den Simple S bezahlen, Gesamtpreis also 356,..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "131° - Montre Seiko Prospex SNE599P1",
+   "kaina_eur": 486.4,
+   "parduotuve": "Ocarat",
+   "nuoroda": "https://www.dealabs.com/bons-plans/montre-seiko-prospex-sne599p1-3487085?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=montre-seiko-prospex-sne599p1-3487085",
+   "data": "2026-12-17T08:58Z",
+   "aprasymas": "486,40€ - Ocarat     Montre Seiko Prospex SNE599P1 Solaire  La Seiko Prospex SNE599P1 est une montre de plongée solaire pour homme, entièrement noire. Son boîtier rond en ac..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "319° - Paypo kod na -10ZŁ MWZ 100ZŁ",
+   "kaina_eur": 2.35,
+   "parduotuve": "PayPo",
+   "nuoroda": "https://www.pepper.pl/kupony/paypo-10zl-mwz-100zl-1416850?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=paypo-10zl-mwz-100zl-1416850",
+   "data": "2026-12-17T08:57Z",
+   "aprasymas": "PayPo    Akcja z kodami promocyjnymi trwa od 14.12.2026 do 18.12.2026 r. lub wyczerpania puli kodów. Kod: \"MIKOLAJ007\" na 10 zł za płatność PayPo  za min. 100 zł albo na..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "147° - [Précommande] Console Nintendo Switch 2 The Duskbloods Édition Limitée",
+   "kaina_eur": 489.99,
+   "parduotuve": "JoyBuy",
+   "nuoroda": "https://www.dealabs.com/bons-plans/precommande-console-nintendo-switch-2-the-duskbloods-edition-limitee-3487513?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=precommande-console-nintendo-switch-2-the-duskbloods-edition-limitee-3487513",
+   "data": "2026-12-17T08:56Z",
+   "aprasymas": "489,99€ - JoyBuy    • Édition limitée Duskbloods • Station d’accueil avec roue rouge foncé et lune de sang • Deux manettes Joy-Con rouge sang • Jeu vendu séparément<..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "423° - Suszarka do butów 350 W Bright z wyłącznikiem czasowym",
+   "kaina_eur": 16.24,
+   "parduotuve": "Jula",
+   "nuoroda": "https://www.pepper.pl/promocje/suszarka-do-butow-350-w-bright-1416984?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=suszarka-do-butow-350-w-bright-1416984",
+   "data": "2026-12-17T08:55Z",
+   "aprasymas": "69zł - Jula        Jednocześnie suszy dwie pary butów      Wyłącznik czasowy      Uchwyt ścienny w zestawi..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "291° - Viben Piec do pizzy 450°C z kamieniem obrotowym",
+   "kaina_eur": 140.94,
+   "parduotuve": "Allegro",
+   "nuoroda": "https://www.pepper.pl/promocje/piec-do-pizzy-450c-z-karmieniem-obrotowym-1415883?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=piec-do-pizzy-450c-z-karmieniem-obrotowym-1415883",
+   "data": "2026-12-17T08:50Z",
+   "aprasymas": "599zł - Allegro     Najtańszy piec do pizzy z obrotowym kamieniem, do tego wysoka moc i 450°C.    ◾ SPECYFIKACJA ◾    Zasilanie:  22..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "275° - HUADADA Puzzle 1000 elementów",
+   "kaina_eur": 2.23,
+   "parduotuve": "Amazon.pl",
+   "nuoroda": "https://www.pepper.pl/promocje/huadada-puzzle-1000-elementow-1416137?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=huadada-puzzle-1000-elementow-1416137",
+   "data": "2026-12-17T08:50Z",
+   "aprasymas": "9,49zł - Amazon.pl    Puzzle dla dorosłych: unikalna grafika, która oddaje magię Burning Man dla Twojego domu Dobrze wykonane: wysokiej jakości materiał z szarego kartonu, przyj..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "219° - 20€ en bon d'achat par Tranche de 50€ sur les Jouets – Ex : LEGO Notre-Dame de Paris 21061 à 75,99€ (Magasins Participants)",
+   "kaina_eur": 20.0,
+   "parduotuve": "Carrefour",
+   "nuoroda": "https://www.dealabs.com/bons-plans/carte-club-20eur-en-bon-dachat-par-tranche-de-50eur-sur-les-jouets-promotions-incluses-ex-lego-notre-dame-de-paris-21061-a-7599eur-3487798?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=carte-club-20eur-en-bon-dachat-par-tranche-de-50eur-sur-les-jouets-promotions-incluses-ex-lego-notre-dame-de-paris-21061-a-7599eur-3487798",
+   "data": "2026-12-17T08:48Z",
+   "aprasymas": "Carrefour     Retour de l'offre sur les jouets chez Carrefour, juste avant Noël !  Du Vendredi 18 au Dimanche 20 décembre inclus, Carrefour offre  20 € en bon ..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "131° - The Rogue Prince of Persia sur Nintendo Switch 2",
+   "kaina_eur": 17.99,
+   "parduotuve": "Cdiscount",
+   "nuoroda": "https://www.dealabs.com/bons-plans/the-rogue-prince-of-persia-jeu-nintendo-switch-2-3486331?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-rogue-prince-of-persia-jeu-nintendo-switch-2-3486331",
+   "data": "2026-12-17T08:42Z",
+   "aprasymas": "17,99€ - Cdiscount     Lien de la version Switch : <a href=\"https://www.cdiscount.com/jeux-pc-video-console/nintendo-switch/the-rogue-prince-of-persia-jeu-nintendo-switch/f-10328-a..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "137° - Dead cells - Return To Castelvania Nintendo Switch (Vendeur Tiers)",
+   "kaina_eur": 29.99,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.dealabs.com/bons-plans/dead-cells-return-to-castelvania-nintendo-switch-3487324?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dead-cells-return-to-castelvania-nintendo-switch-3487324",
+   "data": "2026-12-17T08:42Z",
+   "aprasymas": "29,99€ - Amazon     Me semble être un bon prix au vu des tarif pratiqués ailleurs et sur les sites de 2nd main.   Et puis, dead cells est un jeu excellent donc à ce prix là..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "326° - Plandeka 2m x 2m, budowlana / ogrodowa, z metalowymi oczkami",
+   "kaina_eur": 2.12,
+   "parduotuve": "Amazon.pl",
+   "nuoroda": "https://www.pepper.pl/promocje/plandeka-2m-x-2m-budowlana-ogrodowa-z-metalowymi-oczkami-1416871?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=plandeka-2m-x-2m-budowlana-ogrodowa-z-metalowymi-oczkami-1416871",
+   "data": "2026-12-17T08:35Z",
+   "aprasymas": "8,99zł - Amazon.pl    Na innych amazonach w takiej cenie:  Opis z amazona:  100g /m2 Odporna na rozdarcie plandeka brezentowa do intensywnego użytkowania Pla..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "313° - Perfumy Hugo Boss Bottled Elixir 100ml | Boss The Scent Absolute 100ml 182,62zł | Notino",
+   "kaina_eur": 42.97,
+   "parduotuve": "Notino",
+   "nuoroda": "https://www.pepper.pl/promocje/perfumy-hugo-boss-bottled-elixir-100ml-boss-the-scent-absolute-100ml-18262zl-notino-1417013?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=perfumy-hugo-boss-bottled-elixir-100ml-boss-the-scent-absolute-100ml-18262zl-notino-1417013",
+   "data": "2026-12-17T08:33Z",
+   "aprasymas": "229,87zł - Notino    Dwa Bossy w przyjemnych cenach. Darmowy odbiór osobisty w salonach notino.  <a href=\"https://perfumehub.pl/hugo-boss-boss-bottled-elixir-ekstrakt-perf..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "303° - Oczyszczacz powietrza Electrolux Pure 500 XL 415 m3/h za 664,05zł @ Electrolux",
+   "kaina_eur": 156.25,
+   "parduotuve": "Electrolux",
+   "nuoroda": "https://www.pepper.pl/promocje/oczyszczacz-powietrza-electrolux-pure-500-xl-415-m3h-za-699zl-at-electrolux-1415924?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=oczyszczacz-powietrza-electrolux-pure-500-xl-415-m3h-za-699zl-at-electrolux-1415924",
+   "data": "2026-12-17T08:33Z",
+   "aprasymas": "664,05zł - Electrolux      Oczyszczacz powietrza Electrolux Pure 500 XL 415 m3/h za 699zł.   W innych sklepach powyżej 1000zł, a wykres na <a href=\"https://www.cen..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "314° - Perfumy dla mężczyzn Yves Saint Laurent MYSLF [EDP 100ml]",
+   "kaina_eur": 77.0,
+   "parduotuve": "Notino",
+   "nuoroda": "https://www.pepper.pl/promocje/perfumy-yves-saint-laurent-myslf-edp-100ml-1416522?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=perfumy-yves-saint-laurent-myslf-edp-100ml-1416522",
+   "data": "2026-12-17T08:32Z",
+   "aprasymas": "327,25zł - Notino    • Męska woda perfumowana • Kompozycja kwiatowo-drzewna • Nuty bergamotki • Nuty kwiatu pomarańczy z Tunezji • Akord drzewny z indonezyjską p..."
+  },
+  {
+   "salis": "FR",
+   "pavadinimas": "250° - [The Corner] Smartphone 7,6\" Samsung Galaxy Z Fold 8 - 256 Go,12 Go (via 200€ paiement PayPal et 300€ d'ODR)",
+   "kaina_eur": 200.0,
+   "parduotuve": "Samsung",
+   "nuoroda": "https://www.dealabs.com/bons-plans/corner-boursorama-paypal-odr-samsung-galaxy-z-fold8-3487743?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=corner-boursorama-paypal-odr-samsung-galaxy-z-fold8-3487743",
+   "data": "2026-12-17T08:32Z",
+   "aprasymas": "1 199,15€ - Samsung     Pour les clients Boursorama, passer par le Corner vous permet d'aller sur le site partenaire Samsung, où 300€ de réduction sont proposés sur le téléphone.<br..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "264° - Gears of War 4 za 15,15 zł i Gears 5 za 22,92 zł z Islandzkiego Store / Gears of war 1/2/3 po 9,99 zł - PL Store @Xbox One/Xbox Series X|S",
+   "kaina_eur": 3.56,
+   "parduotuve": "Xbox",
+   "nuoroda": "https://www.pepper.pl/promocje/gears-of-war-4-za-1515-zl-i-gears-5-za-2292-zl-z-islandzkiego-store-gears-of-war-123-po-999-zl-pl-store-at-xbox-onexbox-series-xs-1416835?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gears-of-war-4-za-1515-zl-i-gears-5-za-2292-zl-z-islandzkiego-store-gears-of-war-123-po-999-zl-pl-store-at-xbox-onexbox-series-xs-1416835",
+   "data": "2026-12-17T08:28Z",
+   "aprasymas": "15,15zł - Xbox     Gry po 462 ISK+ i 699 ISK+ / Można płacić PL kartą.   Gears 5  -..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "165° - 1.000 EXTRA °P auf den Online-Einkauf bei amazon.at ab 20€ über PAYBACK! (Personalisiert)",
+   "kaina_eur": 20.0,
+   "parduotuve": "Payback",
+   "nuoroda": "https://www.preisjaeger.at/deals/1000-extra-p-auf-den-online-einkauf-ab-20eur-uber-payback-374562?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=1000-extra-p-auf-den-online-einkauf-ab-20eur-uber-payback-374562",
+   "data": "2026-12-17T08:21Z",
+   "aprasymas": "Payback    1000 extra Payback Punkte auf einem Einkauf ab 20 € bei Amazon.at. Einstieg auf Amazon muss via Payback erfolgen."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "314° - Sweter wojsk lądowych - 90% Wełna - 3 kolory",
+   "kaina_eur": 25.88,
+   "parduotuve": "AMW",
+   "nuoroda": "https://www.pepper.pl/promocje/sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428",
+   "data": "2026-12-17T08:21Z",
+   "aprasymas": "110zł - AMW      Nie tylko charakterystyczny, ale i charakterny sweter prosto z wojska. Dzięki wełnie w chłodne dni ogrzeje nawet tych, których ani ziębi ani grzeje w..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "347° - Klimatyzator Kaisai Fly 3,5 kw WIFI GRZANIE CHLODZENIE",
+   "kaina_eur": 322.77,
+   "parduotuve": "Allegro",
+   "nuoroda": "https://www.pepper.pl/promocje/klimatyzator-kaisai-fly-35-kw-wifi-grzanie-chlodzenie-1416628?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=klimatyzator-kaisai-fly-35-kw-wifi-grzanie-chlodzenie-1416628",
+   "data": "2026-12-17T08:18Z",
+   "aprasymas": "1 371,76zł - Allegro    Właśnie wskoczyło mi powiadomienie w obserwowanych o obniżeniu ceny klimatyzatora Kaisai Fly 3,5 KW. Grzałki ma, WiFi ma itp. Najniższa cena wg mnie w historii...."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "361° - Okrągły stolik kawowy JYSK SNESLEV Ś70 (ocena 4,6/5) – odbiór w sklepie lub dostawa",
+   "kaina_eur": 45.88,
+   "parduotuve": "JYSK",
+   "nuoroda": "https://www.pepper.pl/promocje/okragly-stolik-kawowy-jysk-sneslev-s70-naturalny-dab-z-polka-ocena-465-odbior-w-sklepie-lub-dostawa-1416535?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=okragly-stolik-kawowy-jysk-sneslev-s70-naturalny-dab-z-polka-ocena-465-odbior-w-sklepie-lub-dostawa-1416535",
+   "data": "2026-12-17T08:15Z",
+   "aprasymas": "195zł - JYSK     Okrągły, dwupoziomowy stolik kawowy SNESLEV o średnicy 70 cm przeceniony w JYSK o 60% – z 499 zł na 195 zł (najniższa cena z ostatnich 30 dni przed obniżką r..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "307° - LEGO Icons 11375 Ferrari F2004 i Michael Schumacher | 25 zł na przyszłe zakupy (w opisie Morele, x-kom)",
+   "kaina_eur": 5.88,
+   "parduotuve": "Amazon.pl",
+   "nuoroda": "https://www.pepper.pl/promocje/lego-icons-11375-ferrari-f2004-i-michael-schumacher-1416452?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-icons-11375-ferrari-f2004-i-michael-schumacher-1416452",
+   "data": "2026-12-17T07:56Z",
+   "aprasymas": "229zł - Amazon.pl     Zestaw LEGO® Ferrari F2004 i Michael Schumacher  Cena katalogowa: 379.99 zł Procent ceny katalogowej: 60% Liczba elementów: 735 /..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "491° - Laptop Macbook neo 8GB 256GB silver",
+   "kaina_eur": 611.29,
+   "parduotuve": "Sferis",
+   "nuoroda": "https://www.pepper.pl/promocje/macbook-neo-8gb-256gb-silver-1416972?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=macbook-neo-8gb-256gb-silver-1416972",
+   "data": "2026-12-17T07:51Z",
+   "aprasymas": "2 598zł - Sferis    • Przekątna ekranu: 13 cali • Układ Apple A18 Pro • 6-rdzeniowy procesor • 5-rdzeniowy układ graficzny • 8 GB pamięci • SSD 256 GB<br /..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "298° - Rower szosowy Scott Addict RC 30 (2026) – Shimano 105 Di2 2x12, koła Syncros 40 carbon, 7,6 kg, XS–XL, flame orange",
+   "kaina_eur": 2936.94,
+   "parduotuve": "Bike24",
+   "nuoroda": "https://www.pepper.pl/promocje/rower-szosowy-scott-addict-rc-30-2026-shimano-105-di2-2x12-kola-syncros-40-carbon-76-kg-xs-xl-flame-orange-1416460?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=rower-szosowy-scott-addict-rc-30-2026-shimano-105-di2-2x12-kola-syncros-40-carbon-76-kg-xs-xl-flame-orange-1416460",
+   "data": "2026-12-17T07:49Z",
+   "aprasymas": "12 482zł - Bike24    Addict RC to lekka wyścigowa szosa Scotta z karbonową ramą, a wersja RC 30 ma elektroniczną grupę Shimano 105 Di2 2x12. W zestawie są karbonowe koła Syncros Cap..."
+  },
+  {
+   "salis": "PL",
+   "pavadinimas": "292° - Papier brokatowy 250g/m2 50 arkuszy A4",
+   "kaina_eur": 3.0,
+   "parduotuve": "Amazon.pl",
+   "nuoroda": "https://www.pepper.pl/promocje/papier-brokatowy-250gm2-50-arkuszy-a4-1416287?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=papier-brokatowy-250gm2-50-arkuszy-a4-1416287",
+   "data": "2026-12-17T07:46Z",
+   "aprasymas": "12,73zł - Amazon.pl     Oferta prosta i jednoznaczna.  50szt brokatowych kartek A4 w gramaturze 250.  W odróżnieniu od innej wstawki, która czaruje 50 kartkami 300g/m2, po..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "389° - [Payback Österreich] - 5 % Rabatt auf Nintendo Gutscheine (nur am 17.12.2027)",
+   "kaina_eur": 23.75,
+   "parduotuve": "Payback",
+   "nuoroda": "https://www.preisjaeger.at/deals/payback-osterreich-5-rabatt-auf-nintendo-gutscheine-nur-am-17122027-374456?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=payback-osterreich-5-rabatt-auf-nintendo-gutscheine-nur-am-17122027-374456",
+   "data": "2026-12-17T06:38Z",
+   "aprasymas": "23,75€ - Payback     Über Payback Österreich gibt es nur am 17.12.2026 - 5 % Rabatt beim Kauf von Nintendo-Gutscheinen.  Es müssen mindestens 200 Payback-Punkte eingelöst ..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "178° - 007 First Light ►23,97€ / 34,99€ AT | Xbox Series X|S & PC | Play Anywhere | Xbox Store IS | Metacritic 88 / 8.1",
+   "kaina_eur": 23.97,
+   "parduotuve": "Xbox Store",
+   "nuoroda": "https://www.preisjaeger.at/deals/007-first-light-2397eur-3499eur-de-xbox-series-xs-pc-play-anywhere-xbox-store-is-metacritic-88-81-374556?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=007-first-light-2397eur-3499eur-de-xbox-series-xs-pc-play-anywhere-xbox-store-is-metacritic-88-81-374556",
+   "data": "2026-12-16T23:00Z",
+   "aprasymas": "23,97€ - Xbox Store      007: First Light  ist im  isländischen Xbox Store  für  23,97€  im Angebot. Dank  Xbox Play Anywher..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "289° - Schärdinger Käsescheiben div. Sorten",
+   "kaina_eur": 1.35,
+   "parduotuve": "Lidl",
+   "nuoroda": "https://www.preisjaeger.at/deals/schardinger-kasescheiben-div-sorten-374555?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=schardinger-kasescheiben-div-sorten-374555",
+   "data": "2026-12-16T22:05Z",
+   "aprasymas": "1,35€ - Lidl    Lidl hat wieder „Käsealarm“ ausgerufen    Damit keiner zu Weihnachten leiden muss, am besten jetzt schon eindecken   Schärdinger Käseschei..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "258° - Grand Theft Auto VI: The Album (Deluxe Edition) um 3,99€ statt regulär 11,99€",
+   "kaina_eur": 3.99,
+   "parduotuve": "Apple",
+   "nuoroda": "https://www.preisjaeger.at/deals/grand-theft-auto-vi-the-album-deluxe-edition-um-399eur-statt-regular-1199eur-374548?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=grand-theft-auto-vi-the-album-deluxe-edition-um-399eur-statt-regular-1199eur-374548",
+   "data": "2026-12-16T20:41Z",
+   "aprasymas": "3,99€ - Apple     Für alle die gerne ihre Musik kaufen hier eine Empfehlung: Regulär ist das Album in der Deluxe Version um 11,99€ im iTunes Store gelistet. Die Ausg..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "143° - Wahl 2-in-1 Clip and Shave kabelloser Haarschneider für Herren",
+   "kaina_eur": 45.75,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.preisjaeger.at/deals/wahl-2-in-1-clip-and-shave-kabelloser-haarschneider-fur-herren-374547?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wahl-2-in-1-clip-and-shave-kabelloser-haarschneider-fur-herren-374547",
+   "data": "2026-12-16T18:28Z",
+   "aprasymas": "45,75€ - Amazon      Info zu diesem Artikel     Haarschneide- und Rasiererset - Die perfekte Kombination für all deine Bedürfnisse beim Haarschneiden u..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "220° - Gaming-Stuhl NIBE schwarz Kunstleder/rot bei Jysk",
+   "kaina_eur": 90.0,
+   "parduotuve": "JYSK",
+   "nuoroda": "https://www.preisjaeger.at/deals/gaming-stuhl-nibe-schwarz-kunstlederrot-bei-jysk-374541?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gaming-stuhl-nibe-schwarz-kunstlederrot-bei-jysk-374541",
+   "data": "2026-12-16T18:27Z",
+   "aprasymas": "90€ - JYSK     Den  Gaming-Stuhl NIBE schwarz Kunstleder/rot  bekommt ihr aktuell um 90 Euro bei Jysk. Bisher wurde er um 135 Euro verkauft.   Abholung ..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "144° - OVE Besteckset, braun 16 Stk/Pck bei Jysk im Angebot",
+   "kaina_eur": 10.0,
+   "parduotuve": "JYSK",
+   "nuoroda": "https://www.preisjaeger.at/deals/ove-besteckset-braun-16-stkpck-bei-jysk-im-angebot-374524?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ove-besteckset-braun-16-stkpck-bei-jysk-im-angebot-374524",
+   "data": "2026-12-16T17:47Z",
+   "aprasymas": "10€ - JYSK     Bei Jysk bekommt ihr dieses 16-teilige Besteckset namens OVE um 10 Euro pro Packung. Bisheriger VKP 17,5 laut internem Tracker.  Besteckset in modernem ..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "121° - Capcom Classics Pack (Steam)",
+   "kaina_eur": 19.74,
+   "parduotuve": "Steam",
+   "nuoroda": "https://www.preisjaeger.at/deals/capcom-classics-pack-steam-374427?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=capcom-classics-pack-steam-374427",
+   "data": "2026-12-16T17:46Z",
+   "aprasymas": "19,74€ - Steam     In diesem Bündel enthaltene Artikel   -50%   9,99€  4,99€  50 % Rabatt. 9,99€ regulär, reduziert auf 4,99€  Resident ..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "130° - Dino Crisis Bundle (GOG)",
+   "kaina_eur": 8.49,
+   "parduotuve": "GOG.com",
+   "nuoroda": "https://www.preisjaeger.at/deals/dino-crisis-bundle-gog-374424?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dino-crisis-bundle-gog-374424",
+   "data": "2026-12-16T17:46Z",
+   "aprasymas": "8,49€ - GOG.com      Dino Crisis Bundle includes:     Dino Crisis   Vor drei ..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "119° - Philips Sonicare Diamont und Flosser",
+   "kaina_eur": 131.08,
+   "parduotuve": "Amazon",
+   "nuoroda": "https://www.preisjaeger.at/deals/philips-sonicare-diamont-und-flosser-374374?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=philips-sonicare-diamont-und-flosser-374374",
+   "data": "2026-12-16T17:45Z",
+   "aprasymas": "131,08€ - Amazon    Leute, war ned sicher was ich als vergleichspreis nehmen kann.  Über diesen Artikel    Quad Stream: Der kabellose Philips Sonicar..."
+  },
+  {
+   "salis": "AT",
+   "pavadinimas": "256° - Lidl Magnum Eis Classic 10er Pack",
+   "kaina_eur": 6.99,
+   "parduotuve": "Lidl",
+   "nuoroda": "https://www.preisjaeger.at/deals/lidl-magnum-eis-classic-10er-pack-374545?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lidl-magnum-eis-classic-10er-pack-374545",
+   "data": "2026-12-16T17:31Z",
+   "aprasymas": "6,99€ - Lidl    Beim Lidl gibt’s am Montag der 10er Pack Magnum Eis Classic im Angebot. Ein Eis kostet somit knapp 70 Cent. Laut Angebotsblatt nur das Magnum Classic. Mal schau..."
+  },
   {
    "salis": "PL",
    "pavadinimas": "201° - DIVERSE - Spodnie o swobodnym fasonie - 100% Bawełna- 3 kolory",
@@ -111,12 +894,12 @@
   },
   {
    "salis": "AT",
-   "pavadinimas": "106° - Div. Maybelline New York Schminkprodukte",
-   "kaina_eur": 4.45,
+   "pavadinimas": "181° - Div. Maybelline New York Schminkprodukte",
+   "kaina_eur": 3.41,
    "parduotuve": "dm drogerie markt",
    "nuoroda": "https://www.preisjaeger.at/deals/div-maybelline-new-york-schminkprodukte-374514?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=div-maybelline-new-york-schminkprodukte-374514",
    "data": "2026-12-16T15:00Z",
-   "aprasymas": "4,45€ - dm drogerie markt     Im dm gibts es diverse Produkte von Maybelline New York im Sale.  Zusätzlich kombinierbar mit Payback 25fach auf MNY 4,45-1-0,04 PB=3,41 €<br ..."
+   "aprasymas": "3,41€ - dm drogerie markt     Im dm gibts es diverse Produkte von Maybelline New York im Sale.  Zusätzlich kombinierbar mit Payback 25fach auf MNY 4,45-1-0,04 PB=3,41 €<br ..."
   },
   {
    "salis": "PL",
@@ -228,7 +1011,7 @@
   },
   {
    "salis": "AT",
-   "pavadinimas": "121° - Blanco Etagon 6 - Silgranitspüle, 60x51 cm, mit Schienen, felsgrau 524540",
+   "pavadinimas": "259° - Blanco Etagon 6 - Silgranitspüle, 60x51 cm, mit Schienen, felsgrau 524540",
    "kaina_eur": 199.0,
    "parduotuve": "",
    "nuoroda": "https://www.preisjaeger.at/deals/blanco-etagon-6-silgranitspule-60x51-cm-mit-schienen-felsgrau-524540-374543?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=blanco-etagon-6-silgranitspule-60x51-cm-mit-schienen-felsgrau-524540-374543",
@@ -237,7 +1020,7 @@
   },
   {
    "salis": "AT",
-   "pavadinimas": "114° - 2x Osram Endura Style ovalförmige LED-Wandleuchte mit Sensor | 4.000 K",
+   "pavadinimas": "145° - 2x Osram Endura Style ovalförmige LED-Wandleuchte mit Sensor | 4.000 K",
    "kaina_eur": 37.9,
    "parduotuve": "iBOOD",
    "nuoroda": "https://www.preisjaeger.at/deals/2x-osram-endura-style-ovalformige-led-wandleuchte-mit-sensor-4000-k-374536?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=2x-osram-endura-style-ovalformige-led-wandleuchte-mit-sensor-4000-k-374536",
@@ -246,7 +1029,7 @@
   },
   {
    "salis": "AT",
-   "pavadinimas": "113° - Weihnachtliche Kokosmatten für die Haustür oder den Balkon um 7 Euro bei Möbelix",
+   "pavadinimas": "320° - Weihnachtliche Kokosmatten für die Haustür oder den Balkon um 7 Euro bei Möbelix",
    "kaina_eur": 7.0,
    "parduotuve": "Möbelix",
    "nuoroda": "https://www.preisjaeger.at/deals/weihnachtliche-kokosmatten-fur-die-haustur-oder-den-balkon-um-7-euro-bei-mobelix-374540?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=weihnachtliche-kokosmatten-fur-die-haustur-oder-den-balkon-um-7-euro-bei-mobelix-374540",
@@ -273,7 +1056,7 @@
   },
   {
    "salis": "AT",
-   "pavadinimas": "114° - schleich FARM WORLD | Große Farm mit Bauernhaus 42605 | 92 Teile (kommt nach Weihnachten!)",
+   "pavadinimas": "150° - schleich FARM WORLD | Große Farm mit Bauernhaus 42605 | 92 Teile (kommt nach Weihnachten!)",
    "kaina_eur": 58.86,
    "parduotuve": "Amazon",
    "nuoroda": "https://www.preisjaeger.at/deals/schleich-farm-world-grosse-farm-mit-bauernhaus-42605-92-teile-kommt-nach-weihnachten-374538?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=schleich-farm-world-grosse-farm-mit-bauernhaus-42605-92-teile-kommt-nach-weihnachten-374538",
@@ -282,7 +1065,7 @@
   },
   {
    "salis": "AT",
-   "pavadinimas": "118° - Sage the Barista Touch Impress Espressomaschine in Weiß",
+   "pavadinimas": "151° - Sage the Barista Touch Impress Espressomaschine in Weiß",
    "kaina_eur": 808.95,
    "parduotuve": "iBOOD",
    "nuoroda": "https://www.preisjaeger.at/deals/sage-the-barista-touch-impress-espressomaschine-in-weiss-374539?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sage-the-barista-touch-impress-espressomaschine-in-weiss-374539",
@@ -1944,789 +2727,6 @@
    "nuoroda": "https://www.dealabs.com/bons-plans/montre-hamilton-khaki-field-king-day-date-cadran-noir-40-mm-h64475531-3485653?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=montre-hamilton-khaki-field-king-day-date-cadran-noir-40-mm-h64475531-3485653",
    "data": "2026-12-14T20:15Z",
    "aprasymas": "596€ - Subtil Diamant     DESCRIPTION  Montre Hamilton Khaki Field King Day-Date 40 mm : l'allure militaire, version automatique    Certaines montres n'ont pas besoin d..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "102° - Sportspar Puma Xmas Sale mit viele Trikots, Formula 1 Hoodies und mehr z.B. Formula 1 PUMA Essentials Logo F1 Herren Hoodie für 30,99€",
-   "kaina_eur": 30.99,
-   "parduotuve": "SportSpar",
-   "nuoroda": "https://www.preisjaeger.at/deals/sportspar-puma-xmas-sale-mit-viele-trikots-formula-1-hoodies-und-vieles-mehr-374429?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sportspar-puma-xmas-sale-mit-viele-trikots-formula-1-hoodies-und-vieles-mehr-374429",
-   "data": "2026-12-14T20:14Z",
-   "aprasymas": "30,99€ - SportSpar     Hey PJ  Bei Sportspar läuft gerade der Puma Xmas Sale mit vielen Artikeln aus allen Kategorien. Mit dabei sind z.B. Trikots von AC Mailand, Man City ode..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "109° - Canon PIXMA TS4150I -WLAN-Multifunktionsdrucker mit Papierkassette und Frontbedienung & Duplexdruck bei Amazon",
-   "kaina_eur": 40.52,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.preisjaeger.at/deals/canon-pixma-ts4150i-wlan-multifunktionsdrucker-mit-papierkassette-und-frontbedienung-duplexdruck-bei-amazon-374437?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=canon-pixma-ts4150i-wlan-multifunktionsdrucker-mit-papierkassette-und-frontbedienung-duplexdruck-bei-amazon-374437",
-   "data": "2026-12-14T20:12Z",
-   "aprasymas": "40,52€ - Amazon     40,52 Euro mit Paketsteuer und Prime-Versand statt <a href=\"https://geizhals.at/canon-pixma-ts4150i-7181c006-a3616171.html?t=v&hloc=at&hloc=de&hl..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "280° - Klocki LEGO 42227 Technic - SUV Jeep Wrangler Rubicon (również Empik)",
-   "kaina_eur": 39.05,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/lego-42227-technic-suv-jeep-wrangler-rubicon-1415405?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-42227-technic-suv-jeep-wrangler-rubicon-1415405",
-   "data": "2026-12-14T20:12Z",
-   "aprasymas": "165,98zł - Amazon.pl     Promocja również w Empiku:  https://www.empik.com/su..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "127° - Mega Man 11 sur Xbox One & Series X|S (Dématérialisé)",
-   "kaina_eur": 4.49,
-   "parduotuve": "Xbox Store",
-   "nuoroda": "https://www.dealabs.com/bons-plans/mega-man-11-sur-xbox-one-series-xs-dematerialise-3485219?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mega-man-11-sur-xbox-one-series-xs-dematerialise-3485219",
-   "data": "2026-12-14T20:12Z",
-   "aprasymas": "4,49€ - Xbox Store     Bon plan pour les amateurs de plateforme 2D : Mega Man 11 est le nouvel opus de la série, en version dématérialisée sur Xbox.  Le jeu garde les défis cl..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "131° - [Nouveaux clients] Console portable Trimui Brick Pro - Écran IPS 3.95\", Linux, Allwinner A133P, 8Go eMMC, 1Go LPDDR3, 5000mAh (Sans jeux)",
-   "kaina_eur": 65.76,
-   "parduotuve": "Alibaba",
-   "nuoroda": "https://www.dealabs.com/bons-plans/nouveaux-clients-console-portable-trimui-brick-pro-ecran-ips-395-linux-allwinner-a133p-8go-emmc-1go-lpddr3-5000mah-sans-jeux-3485504?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nouveaux-clients-console-portable-trimui-brick-pro-ecran-ips-395-linux-allwinner-a133p-8go-emmc-1go-lpddr3-5000mah-sans-jeux-3485504",
-   "data": "2026-12-14T20:12Z",
-   "aprasymas": "65,76€ - Alibaba     Prix  intéressant :)    Attention, il n'y a pas de jeux intégrés.    Offre valable exclusivement pour les nouveaux clients</s..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "214° - Mortal Shell II - PS5",
-   "kaina_eur": 28.84,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/mortal-shell-ii-ps5-2116770?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mortal-shell-ii-ps5-2116770",
-   "data": "2026-12-14T20:10Z",
-   "aprasymas": "28,84€ - Amazon      Acerca de este producto  • LEVÁNTATE, HARBINGER. Purifica un mundo devastado. Derriba a los falsos dioses. Reclama lo que es tuyo • SU CARNE ES T..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "165° - Sélection d'articles Pyrex en verre - Ex : Plat à four en verre borosilicate, 21 x 13 x 5 cm",
-   "kaina_eur": 3.99,
-   "parduotuve": "Showroomprivé",
-   "nuoroda": "https://www.dealabs.com/bons-plans/selection-darticles-pyrex-en-verre-ex-plat-a-four-en-verre-borosilicate-21-x-13-x-5-cm-3485753?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=selection-darticles-pyrex-en-verre-ex-plat-a-four-en-verre-borosilicate-21-x-13-x-5-cm-3485753",
-   "data": "2026-12-14T20:09Z",
-   "aprasymas": "3,99€ - Showroomprivé      Sélection d'articles Pyrex en verre fabriqués en France dès 3,50 € – Ex. Lot de 4 plats à four de 1,4 à 3,8 L à 24,90 €   Belle sélectio..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "359° - Victorinox obcinacz do paznokci, NailClipper, Swiss Made, 8.2050.B1 | ewentualnie z Amazon.de",
-   "kaina_eur": 9.89,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/victorinox-obcinacz-do-paznokci-nailclipper-swiss-made-82050b1-ewentualnie-z-amazonde-1415388?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=victorinox-obcinacz-do-paznokci-nailclipper-swiss-made-82050b1-ewentualnie-z-amazonde-1415388",
-   "data": "2026-12-14T20:07Z",
-   "aprasymas": "42,02zł - Amazon.pl     Wysyła i sprzedaje Amazon. Darmowa dostawa z Amazon Prime.  <a href=\"https://allegro.pl/produkt/obcinacz-do-paznokci-victorinox-8-2050-b1-cz..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "149° - Baskets New Balance 2002R Light Raspberry - Du 36 au 45,5",
-   "kaina_eur": 75.0,
-   "parduotuve": "New Balance",
-   "nuoroda": "https://www.dealabs.com/bons-plans/new-balance-2002r-light-raspberry-3485748?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=new-balance-2002r-light-raspberry-3485748",
-   "data": "2026-12-14T20:06Z",
-   "aprasymas": "75€ - New Balance    Unisexe Tailles disponibles : 36, 37, 38, 38.5, 41.5, 42, 42.5, 43, 45, 45.5"
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "328° - Naturalny żel pod prysznic Yope Róża i Kadzidło 400 ml",
-   "kaina_eur": 3.2,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/naturalny-zel-pod-prysznic-yope-roza-i-kadzidlo-400-ml-1414386?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=naturalny-zel-pod-prysznic-yope-roza-i-kadzidlo-400-ml-1414386",
-   "data": "2026-12-14T20:05Z",
-   "aprasymas": "13,59zł - Amazon.pl    Naturalny żel pod prysznic Yope Róża i Kadzidło 400 ml  Sprzedaż i wysyłka przez Amazon   Łapie się na kup za min.150zł, otrzymaj 25zł na przyszł..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "274° - Recopilación ofertas de moda en Amazon. Productos nuevos",
-   "kaina_eur": 14.0,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/recopilacion-ofertas-de-moda-en-amazon-productos-nuevos-2116850?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-ofertas-de-moda-en-amazon-productos-nuevos-2116850",
-   "data": "2026-12-14T20:03Z",
-   "aprasymas": "Amazon      Hurley, Bañador Hombre, Phantom Naturals Sessions 16, 38, Azul  —  14 €  (ant..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "121° - [Nintendo eShop] LEGO Jurassic World (Nintendo Switch / Switch 2, Digital, Koop, PEGI 7 / USK 6) - nur bis 31.12.",
-   "kaina_eur": 3.99,
-   "parduotuve": "Nintendo",
-   "nuoroda": "https://www.preisjaeger.at/deals/nintendo-eshop-lego-jurassic-world-nintendo-switch-switch-2-digital-koop-pegi-7-usk-6-nur-bis-3112-374445?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-eshop-lego-jurassic-world-nintendo-switch-switch-2-digital-koop-pegi-7-usk-6-nur-bis-3112-374445",
-   "data": "2026-12-14T19:59Z",
-   "aprasymas": "3,99€ - Nintendo     Hi zusammen,  im My Nintendo Store (und direkt im eShop auf der Konsole) bekommt ihr gerade LEGO Jurassic World für die Nintendo Switch als digitalen Do..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "557° - KWB Juego de 3 cuchillos de corte de 9 + 18 mm (función de bloqueo, para cuchillas cortables), cuchillo multiusos",
-   "kaina_eur": 2.89,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/kwb-juego-de-3-cuchillos-de-corte-de-9-18-mm-funcion-de-bloqueo-para-cuchillas-cortables-cuchillo-multiusos-2116842?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kwb-juego-de-3-cuchillos-de-corte-de-9-18-mm-funcion-de-bloqueo-para-cuchillas-cortables-cuchillo-multiusos-2116842",
-   "data": "2026-12-14T19:53Z",
-   "aprasymas": "2,89€ - Amazon    KWB Juego de 3 cuchillos de corte de 9 + 18 mm (función de bloqueo, para cuchillas cortables), cuchillo multiusos  El  juego de cuchillos de corte..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "304° - Polo Calvin Klein",
-   "kaina_eur": 11.99,
-   "parduotuve": "Privalia",
-   "nuoroda": "https://www.chollometro.com/ofertas/polo-calvin-klein-2116738?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=polo-calvin-klein-2116738",
-   "data": "2026-12-14T19:53Z",
-   "aprasymas": "11,99€ - Privalia    Descripción Polo \"Performance Crosstown Pique\" Color Blanco Composición 52% algodón, 45% poliéster y 3% elastano"
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "287° - Filament Bambu Lab PETG Basic 1 kg – 8,76 €/szt. przy zakupie 14+ sztuk, Holiday Sale do 5.01",
-   "kaina_eur": 8.76,
-   "parduotuve": "Bambu Store",
-   "nuoroda": "https://www.pepper.pl/promocje/filament-bambu-lab-petg-basic-1-kg-847-eurszt-przy-zakupie-14-sztuk-holiday-sale-do-501-1415276?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=filament-bambu-lab-petg-basic-1-kg-847-eurszt-przy-zakupie-14-sztuk-holiday-sale-do-501-1415276",
-   "data": "2026-12-14T19:51Z",
-   "aprasymas": "39,16zł - Bambu Store     DOPRECYZOWANIE: 8,47 € to cena za refill (bez szpulki) przy 14+ szt.; wariant ze szpulką przy 14+ to 10,06 €/szt. Ceny sklepu zawierają niemiecki VAT i są pr..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "351° - Playseat Formula Instinct - F1 Edition",
-   "kaina_eur": 360.89,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/playseat-formula-instinct-f1-edition-2116807?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playseat-formula-instinct-f1-edition-2116807",
-   "data": "2026-12-14T19:49Z",
-   "aprasymas": "360,89€ - Amazon       Posición de carrera auténtica de F1       Modufoam: Confort dinámico Diseñado para acoger a corredores de todas las edades y tamañ..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "263° - Videojuego Dragon Ball: Sparking! Zero - Nintendo Switch 2 (Game-Key Card, +180 luchadores, Español)",
-   "kaina_eur": 28.84,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/videojuego-dragon-ball-sparking-zero-nintendo-switch-2-game-key-card-180-luchadores-espanol-2116376?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=videojuego-dragon-ball-sparking-zero-nintendo-switch-2-game-key-card-180-luchadores-espanol-2116376",
-   "data": "2026-12-14T19:46Z",
-   "aprasymas": "28,84€ - Amazon     La explosiva, espectacular y esperadísima continuación de la legendaria saga  Budokai Tenkaichi  desarrollada por  Spike Chunsoft  y pu..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "132° - Montre Mido multifort tv chronometre noire (cicala.it)",
-   "kaina_eur": 1250.16,
-   "parduotuve": "",
-   "nuoroda": "https://www.dealabs.com/bons-plans/mido-multifort-tv-chronometre-noire-3484663?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mido-multifort-tv-chronometre-noire-3484663",
-   "data": "2026-12-14T19:45Z",
-   "aprasymas": "1 250,16€    La Mido Multifort TV Big Date Chronometer M049.567.11.051.00 (réf. M0495671105100) est le premier modèle de la collection Multifort doté d'un mouvement certifié..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "287° - WERKTHOR Cadenas Textiles Coche Nieve Juego de 2, Homologadas EN 16662-1 - Neum de 13 a 20 Pulgadas, Coche y SUV, Montaje 2 Min talla M y L.",
-   "kaina_eur": 23.1,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/werkthor-cadenas-textiles-coche-nieve-juego-de-2-homologadas-en-16662-1-neum-de-13-a-20-pulgadas-coche-y-suv-montaje-2-min-talla-m-y-l-2116812?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=werkthor-cadenas-textiles-coche-nieve-juego-de-2-homologadas-en-16662-1-neum-de-13-a-20-pulgadas-coche-y-suv-montaje-2-min-talla-m-y-l-2116812",
-   "data": "2026-12-14T19:45Z",
-   "aprasymas": "23,10€ - Amazon    ELIGE LA TALLA CORRECTA - Las cadenas textiles solo sirven si la talla coincide exactamente con el neumático (p. ej. 205/55 R16, indicado en el lateral de la ru..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "317° - Wiertła stopniowe Retoo HSS 3 szt., tytanowe, 4-12/20/32 mm",
-   "kaina_eur": 3.17,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/wiertla-stopniowe-retoo-hss-3-szt-tytanowe-4-122032-mm-1414869?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wiertla-stopniowe-retoo-hss-3-szt-tytanowe-4-122032-mm-1414869",
-   "data": "2026-12-14T19:44Z",
-   "aprasymas": "13,49zł - Amazon.pl     Zestaw 3 wierteł stopniowych Retoo w rozmiarach 4-12 mm, 4-20 mm i 4-32 mm. Wiertła wykonane są z stali szybkotnącej z powłoką tytanową, co zwiększa ich odpo..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "208° - Portátil Microsoft Surface Laptop 13\" 2ª Ed. Grafito (Snapdragon X2 Plus, 16GB RAM, 512GB, Táctil, W11) - 10% extra Prime Student (1.070€)",
-   "kaina_eur": 1.07,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/portatil-microsoft-surface-laptop-13-2a-ed-grafito-snapdragon-x2-plus-16gb-ram-512gb-tactil-w11-10-extra-prime-student-1070eur-2116554?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=portatil-microsoft-surface-laptop-13-2a-ed-grafito-snapdragon-x2-plus-16gb-ram-512gb-tactil-w11-10-extra-prime-student-1070eur-2116554",
-   "data": "2026-12-14T19:44Z",
-   "aprasymas": "1.189,26€ - Amazon     El ultraligero, elegante y eficiente ordenador portátil Copilot+ PC de última generación de  Microsoft , modelo  Surface Laptop de 13 p..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "406° - Czarne koronkowe body damskie z długim rękawem PURE SIN Gold Night",
-   "kaina_eur": 14.12,
-   "parduotuve": "Intymna",
-   "nuoroda": "https://www.pepper.pl/promocje/czarne-koronkowe-body-damskie-z-dlugim-rekawem-pure-sin-gold-night-1415324?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=czarne-koronkowe-body-damskie-z-dlugim-rekawem-pure-sin-gold-night-1415324",
-   "data": "2026-12-14T19:43Z",
-   "aprasymas": "59,99zł - Intymna     W sklepie Intymna.pl czarne koronkowe body z długim rękawem marki własnej PURE SIN (model Gold Night) zostało przecenione ze 179,99 zł na 59,99 zł (-67%). Na..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "365° - Smart TV QNED MiniLED 85\" LG 85QNED72B6A 2026 4K UHD (Sin reflejos 94%, α7 AI Gen9, webOS 26, HDR10)",
-   "kaina_eur": 941.32,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/smart-tv-qned-miniled-85-lg-85qned72b6a-2026-4k-uhd-sin-reflejos-94-a7-ai-gen9-webos-26-hdr10-2101413?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=smart-tv-qned-miniled-85-lg-85qned72b6a-2026-4k-uhd-sin-reflejos-94-a7-ai-gen9-webos-26-hdr10-2101413",
-   "data": "2026-12-14T19:43Z",
-   "aprasymas": "941,32€ - Amazon    El monumental, luminoso y envolvente televisor de gran formato de  LG , en su modelo  QNED MiniLED AI 85QNED72B6A de 85 pulgadas (215 cm) ..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "256° - Halls Extra Fuerte, Caramelo Sin Azúcar, Caja de 20 Sticks de 32g",
-   "kaina_eur": 8.28,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/halls-caramelos-sabor-extra-fuerte-sin-azucar-paquete-de-4-x-32ghalls-extra-fuerte-caramelo-sin-azucar-caja-de-20-sticks-de-32g-2091319?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=halls-caramelos-sabor-extra-fuerte-sin-azucar-paquete-de-4-x-32ghalls-extra-fuerte-caramelo-sin-azucar-caja-de-20-sticks-de-32g-2091319",
-   "data": "2026-12-14T19:41Z",
-   "aprasymas": "8,28€ - Amazon       Halls Caramelos Refrescantes es la elección perfecta para quienes buscan un delicioso sabor a menta fuerte    Con ingredientes de calidad..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "289° - Spodnie jeansowe JJ REBEL Jrebryan Jjcraft Mf 635 Noos - Mężczyźni r. 32W / 34L",
-   "kaina_eur": 8.58,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/spodnie-jeansowe-jj-rebel-jrebryan-jjcraft-mf-635-noos-mezczyzni-1415171?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=spodnie-jeansowe-jj-rebel-jrebryan-jjcraft-mf-635-noos-mezczyzni-1415171",
-   "data": "2026-12-14T19:38Z",
-   "aprasymas": "36,48zł - Amazon.pl     Dżinsy męskie z marki JJ REBEL, znanej z klasycznych stylizacji. Modele z serii Jjcraft Mf 635 Noos są wykonane z materiałów zapewniających komfort i trwałoś..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "232° - Hamilton Reloj automático H77805335",
-   "kaina_eur": 1099.77,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/hamilton-reloj-automatico-h77805335-2115961?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hamilton-reloj-automatico-h77805335-2115961",
-   "data": "2026-12-14T19:38Z",
-   "aprasymas": "1.099,77€ - Amazon    El Hamilton Khaki Navy Frogman Titanium Auto (H77805335) es un reloj de buceo automático de 46 mm en caja de titanio, resistente al agua hasta 100 bar (1.000 me..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "285° - Zestaw Końcówek Kablowych BAURIX 1200 szt., Izolowane Tulejki Zaciskowe DIN 46228-4 (0,5–10 mm²)",
-   "kaina_eur": 4.15,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/zestaw-koncowek-kablowych-baurix-1200-szt-izolowane-tulejki-zaciskowe-din-46228-4-05-10-mm2-1415210?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zestaw-koncowek-kablowych-baurix-1200-szt-izolowane-tulejki-zaciskowe-din-46228-4-05-10-mm2-1415210",
-   "data": "2026-12-14T19:37Z",
-   "aprasymas": "17,63zł - Amazon.pl    Zestaw BAURIX zawiera 1200 izolowanych tulejek kablowych w rozmiarach od 0,5 do 10 mm². Wykonane zgodnie z normą DIN 46228-4, z oznaczeniami kolorystycznymi uła..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "260° - SUPTEK Stojak na monitor PC dla monitorów LED LCD od 13 do 32 cali, regulowane ramię monitora ze sprężyną gazową - udźwig do 9 kg",
-   "kaina_eur": 18.73,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/suptek-stojak-na-monitor-pc-dla-monitorow-led-lcd-od-13-do-32-cali-regulowane-ramie-monitora-ze-sprezyna-gazowa-udzwig-do-9-kg-1414963?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=suptek-stojak-na-monitor-pc-dla-monitorow-led-lcd-od-13-do-32-cali-regulowane-ramie-monitora-ze-sprezyna-gazowa-udzwig-do-9-kg-1414963",
-   "data": "2026-12-14T19:36Z",
-   "aprasymas": "79,61zł - Amazon.pl     Darmowa dostawa w  PRIME   Odzyskaj porządek na biurku i wygodniej pracuj! Ramię Suptek na monitor 13–32\" ma sprężynę gazową, więc ekran ..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "162° - Ecran PC 24\" Samsung Odyssey G3 LS24HG302EU - Full HD, Dalle IPS, 1 ms, 200Hz, HDMI / DP, HDR10, AMD FreeSync Premium",
-   "kaina_eur": 80.96,
-   "parduotuve": "LDLC",
-   "nuoroda": "https://www.dealabs.com/bons-plans/ecran-pc-24-samsung-odyssey-g3-ls24hg302eu-full-hd-dalle-ips-1-ms-200hz-hdmi-dp-hdr10-amd-freesync-premium-3485765?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ecran-pc-24-samsung-odyssey-g3-ls24hg302eu-full-hd-dalle-ips-1-ms-200hz-hdmi-dp-hdr10-amd-freesync-premium-3485765",
-   "data": "2026-12-14T19:35Z",
-   "aprasymas": "80,96€ - LDLC     Prix sympa pour cet Ecran PC 24\" Samsung Odyssey G3 LS24HG302EU - Full HD, Dalle IPS, 1 ms, 200Hz, HDMI / DP, AMD FreeSync Premium . (y)  <..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "288° - Smartfon Samsung Galaxy Z Fold8 12/256GB Fioletowy [PL dystrybucja] z promocjami Samsung Polska",
-   "kaina_eur": 1376.47,
-   "parduotuve": "RTV Euro AGD",
-   "nuoroda": "https://www.pepper.pl/promocje/smartfon-samsung-galaxy-z-fold8-12256gb-fioletowy-pl-dystrybucja-z-promocjami-samsung-polska-1415331?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=smartfon-samsung-galaxy-z-fold8-12256gb-fioletowy-pl-dystrybucja-z-promocjami-samsung-polska-1415331",
-   "data": "2026-12-14T19:31Z",
-   "aprasymas": "5 849,99zł - RTV Euro AGD     Smartfon Samsung Galaxy Z Fold8 12/256GB w fioletowym kolorze. Jako jedyna z obecnych \"tanich\" ofert tego modelu dotyczy egzemplarzy przeznaczonych na polski..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "282° - Obiektyw Sony FE 24-105mm F4 G OSS + CASHBACK 1000zł + dla posiadaczy Welcome to Alpha Cashback 450zł / możliwe 1298zł",
-   "kaina_eur": 235.29,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.pepper.pl/promocje/obiektyw-sony-fe-24-105mm-f4-g-oss-cashback-1000zl-dla-posiadaczy-welcome-to-alpha-cashback-450zl-mozliwe-1298zl-1415287?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=obiektyw-sony-fe-24-105mm-f4-g-oss-cashback-1000zl-dla-posiadaczy-welcome-to-alpha-cashback-450zl-mozliwe-1298zl-1415287",
-   "data": "2026-12-14T19:30Z",
-   "aprasymas": "2 748zł - MediaMarkt    Obiektyw Sony FE 24-105mm F4 G OSS + CASHBACK 1000zł + dla posiadaczy Welcome to Alpha Cashback 450zł   Finalnie możliwe 1298zł. Taniej nie było, a je..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "155° - Tomb Raider IV-V-VI Remastered sur PS5",
-   "kaina_eur": 13.96,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.dealabs.com/bons-plans/tomb-raider-iv-v-vi-remastered-sur-ps5-3485831?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tomb-raider-iv-v-vi-remastered-sur-ps5-3485831",
-   "data": "2026-12-14T19:30Z",
-   "aprasymas": "13,96€ - Amazon     Tomb Raider : The Last Revelation –  Lara Croft découvre le tombeau perdu du dieu égyptien Seth et le libère involontairement, accomplissan..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "396° - Maszynka do golenia BIC Hybrid 5 Flex Razor, uchwyt + 10 wkładów, 5 tytanowych ostrzy z powłoką Nanotech, precyzyjne ostrze",
-   "kaina_eur": 12.7,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/maszynka-do-golenia-bic-hybrid-5-flex-razor-uchwyt-10-wkladow-5-tytanowych-ostrzy-z-powloka-nanotech-precyzyjne-ostrze-1415410?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=maszynka-do-golenia-bic-hybrid-5-flex-razor-uchwyt-10-wkladow-5-tytanowych-ostrzy-z-powloka-nanotech-precyzyjne-ostrze-1415410",
-   "data": "2026-12-14T19:28Z",
-   "aprasymas": "53,97zł - Amazon.pl     Legenda głosi ze lepsze od popularnych producentów.  Golarka męska BIC Hybrid 5 Flex: bardzo precyzyjne golenie dzięki 5 ruchomym ostrzom z tytanem..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "150° - Fallout 4 Game of the Year Edition sur PC (Dématérialisé)",
-   "kaina_eur": 9.99,
-   "parduotuve": "GOG",
-   "nuoroda": "https://www.dealabs.com/bons-plans/fallout-4-game-of-the-year-edition-pc-dematerialise-3485358?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fallout-4-game-of-the-year-edition-pc-dematerialise-3485358",
-   "data": "2026-12-14T19:26Z",
-   "aprasymas": "9,99€ - GOG     Belle promo GOG sur l'édition Game of the Year, jeu de base et six extensions inclus, en version PC sans DRM et en français. Aucune date de fin affichée sur ..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "168° - Boitier Disque Dur ou SSD 2.5\" ORICO ABS-25PW1C- 6Gbps USB C 3.1 (vendeur tiers)",
-   "kaina_eur": 7.99,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.dealabs.com/bons-plans/boitier-disque-dur-ou-ssd-25-orico-abs-25pw1c-6gbps-usb-c-31-vendeur-tiers-3485782?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boitier-disque-dur-ou-ssd-25-orico-abs-25pw1c-6gbps-usb-c-31-vendeur-tiers-3485782",
-   "data": "2026-12-14T19:24Z",
-   "aprasymas": "7,99€ - Amazon       À propos de ce produit      6 Gbit/s avec UASP accéléré: Le boîtier de disque dur ORICO 2,5\" prend en charge UASP et TR..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "290° - Pulpo Entero Cocido 400g / Pulpo troceado 250g / Pata de pulpo 250g",
-   "kaina_eur": 10.39,
-   "parduotuve": "Lidl",
-   "nuoroda": "https://www.chollometro.com/ofertas/pulpo-entero-cocido-400g-pulpo-troceado-250g-pata-de-pulpo-250g-2116735?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=pulpo-entero-cocido-400g-pulpo-troceado-250g-pata-de-pulpo-250g-2116735",
-   "data": "2026-12-14T19:24Z",
-   "aprasymas": "10,39€ - Lidl     ¡Menuda pulpería se ha montado Lidl! Desde el jueves 24 de Diciembre, Pulpo entero cocido de 400 g a 10.39€ con Lidl Plus, pata de 250 g a 7.19€ y pulpo troc..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "206° - Eden Genesis PS5",
-   "kaina_eur": 26.36,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/eden-genesis-ps5-2116468?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=eden-genesis-ps5-2116468",
-   "data": "2026-12-14T19:24Z",
-   "aprasymas": "26,36€ - Amazon       La Edición Estándar de Eden Genesis incluye: Juego Completo y Manual de Instrucciones.      Ritmo de juego frenético: Eden Genesis..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "878° - Final Fantasy VII Rebirth ps5",
-   "kaina_eur": 15.62,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/final-fantasy-vii-rebirth-ps5-2116799?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=final-fantasy-vii-rebirth-ps5-2116799",
-   "data": "2026-12-14T19:23Z",
-   "aprasymas": "15,62€ - MediaMarkt      Final Fantasy VII Rebirth  es un videojuego de rol para PlayStation 5 y la segunda entrega independiente del remake tras Midgar. Su rasgo pri..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "231° - Metal Gear Solid: Master Collection Volume 2 – Day One Edition por 32,15 € en Amazon",
-   "kaina_eur": 32.15,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/metal-gear-solid-master-collection-volume-2-day-one-edition-por-3215-eur-en-amazon-2116446?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=metal-gear-solid-master-collection-volume-2-day-one-edition-por-3215-eur-en-amazon-2116446",
-   "data": "2026-12-14T19:22Z",
-   "aprasymas": "32,15€ - Amazon     Recopilación con Metal Gear Solid 4: Guns of the Patriots, Metal Gear Solid: Peace Walker (versión HD Collection) y Metal Gear: Ghost Babel, con banda sonora..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "140° - LEGO Technic 42211- Véhicule Lunaire Lunar Outpost",
-   "kaina_eur": 59.99,
-   "parduotuve": "E.Leclerc",
-   "nuoroda": "https://www.dealabs.com/bons-plans/lego-technic-42211-vehicule-lunaire-lunar-outpost-1082-pieces-3485306?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-technic-42211-vehicule-lunaire-lunar-outpost-1082-pieces-3485306",
-   "data": "2026-12-14T19:21Z",
-   "aprasymas": "59,99€ - E.Leclerc     Un très bon prix sans cagnottage sur ce set retiré !  Hors stock sur amazon, à 99,99€ sur cdiscount / <a href=\"https://www.fnac.com/LEGO-Technic-42211-V..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "300° - Rawiad 100W szybkie ładowanie dwa kable po dwa metry, 7,5pln/sztuka, w opisie dwa 1metrowe oraz dwa białe 2m MWZ20/100",
-   "kaina_eur": 3.53,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/rawiad-100w-szybkie-ladowanie-dwa-kable-po-dwa-metry-75plnsztuka-w-opisie-dwa-1metrowe-mwz20100-1415292?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=rawiad-100w-szybkie-ladowanie-dwa-kable-po-dwa-metry-75plnsztuka-w-opisie-dwa-1metrowe-mwz20100-1415292",
-   "data": "2026-12-14T19:20Z",
-   "aprasymas": "14,99zł - Amazon.pl    Ładowanie i szybki transfer danych PD3.1 100 W: przewód ładujący RAVIAD do USB C o długości 2 m obsługuje PD3.0 i QC3.0, zapewnia super szybkie ładowanie do 100..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "123° - Manette sans fil Xbox Edition Anniversaire 25 Ans",
-   "kaina_eur": 57.99,
-   "parduotuve": "Cdiscount",
-   "nuoroda": "https://www.dealabs.com/bons-plans/manette-sans-fil-xbox-edition-25-ans-3485968?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=manette-sans-fil-xbox-edition-25-ans-3485968",
-   "data": "2026-12-14T19:20Z",
-   "aprasymas": "57,99€ - Cdiscount    Célèbre l'héritage de XBOX avec la manette sans fil XBOX X25 Édition Spéciale en vert OG translucide, avec des touches qui remontent au lancement original. Admi..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "123° - Bose QuietComfort Kopfhörer (2. Gen.) – Kabellose Over-Ear-Kopfhörer, aktives Noise-Cancelling, Mikrofon, 360-Grad-Sound",
-   "kaina_eur": 243.41,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.preisjaeger.at/deals/bose-quietcomfort-kopfhorer-2-gen-kabellose-over-ear-kopfhorer-aktives-noise-cancelling-mikrofon-360-grad-sound-374441?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=bose-quietcomfort-kopfhorer-2-gen-kabellose-over-ear-kopfhorer-aktives-noise-cancelling-mikrofon-360-grad-sound-374441",
-   "data": "2026-12-14T19:18Z",
-   "aprasymas": "243,41€ - Amazon     Preisvergleich ab <a href=\"https://geizhals.at/bose-quietcomfort-headphones-2nd-gen-black-895491-0100-a3906283.html?t=v&hloc=at&hloc=de&hloc=eu&a..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "130° - Scie Plongeante 1300W Makita SP6000J sans rail avec Coffret Makpac 4 - Sans Rail",
-   "kaina_eur": 279.0,
-   "parduotuve": "Cdiscount",
-   "nuoroda": "https://www.dealabs.com/bons-plans/scie-plongeante-makita-3485606?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=scie-plongeante-makita-3485606",
-   "data": "2026-12-14T19:17Z",
-   "aprasymas": "279€ - Cdiscount    Scie circulaire plongeante 1300W diam.165mm - MAKITA - Avec MakPak, Sans rail - SP6000J Code promo de 10€ pour 129€ d’achat . Et si vous rajoutez 10€ de pr..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "330° - Akumulatorki AAA Amazon Basics 24 szt. (800 mAh, NiMH, wstępnie naładowane) @ Amazon",
-   "kaina_eur": 13.53,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/akumulatorki-aaa-amazon-basics-24-szt-800-mah-nimh-wstepnie-naladowane-at-amazon-1415254?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=akumulatorki-aaa-amazon-basics-24-szt-800-mah-nimh-wstepnie-naladowane-at-amazon-1415254",
-   "data": "2026-12-14T19:16Z",
-   "aprasymas": "57,52zł - Amazon.pl      Akumulatorki AAA Amazon Basics 24 szt. (800 mAh, NiMH, wstępnie naładowane, niski poziom samorozładowania) na Amazon. Darmowa dostawa z Prime. To kom..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "300° - TENERYFA - loty czarterowe z Poznania, Warszawy oraz Katowic za 599 zł, bagaż rejestrowany 20 kg w cenie, 17 - 24 grudnia",
-   "kaina_eur": 140.94,
-   "parduotuve": "Rainbow",
-   "nuoroda": "https://www.pepper.pl/promocje/teneryfa-loty-czarterowe-z-poznania-warszawy-oraz-katowic-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-17-24-grudnia-1415275?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=teneryfa-loty-czarterowe-z-poznania-warszawy-oraz-katowic-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-17-24-grudnia-1415275",
-   "data": "2026-12-14T19:16Z",
-   "aprasymas": "599zł - Rainbow     Bezpośrednie loty czarterowe na Wyspy Kanaryjskie w fajnej cenie :) Tym razem na Teneryfę.  Termin:  17 - 24 grudnia"
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "167° - Marvel's Spider-Man : Miles Morales sur PS5",
-   "kaina_eur": 28.74,
-   "parduotuve": "E.Leclerc",
-   "nuoroda": "https://www.dealabs.com/bons-plans/marvels-spider-man-miles-morales-ps5-3485636?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=marvels-spider-man-miles-morales-ps5-3485636",
-   "data": "2026-12-14T19:10Z",
-   "aprasymas": "28,74€ - E.Leclerc     Dans la dernière aventure de l`univers Marvel`s Spider-Man, le jeune Miles Morales prend ses marques dans son nouveau foyer tout en marchant dans les pas de ..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "355° - Zwijana taśma miernicza 7,5 m z blokadą i uchwytem",
-   "kaina_eur": 2.09,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/zwijana-tasma-miernicza-75-m-z-blokada-i-uchwytem-1414912?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zwijana-tasma-miernicza-75-m-z-blokada-i-uchwytem-1414912",
-   "data": "2026-12-14T19:09Z",
-   "aprasymas": "8,88zł - Amazon.pl       Zwijana taśma miernicza o długości 7,5 metra.    Z blokadą i uchwytem.    Do pomiarów podczas prac w domu i warsztacie. </..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "352° - Somat Excellence 3in1 Lemon Kapsułki do zmywarki 2x88 szt. (0,51 zł/szt.) @ Allegro",
-   "kaina_eur": 17.64,
-   "parduotuve": "Allegro",
-   "nuoroda": "https://www.pepper.pl/promocje/somat-excellence-3in1-lemon-kapsulki-do-zmywarki-2x88-szt-051-zlszt-at-allegro-1411364?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=somat-excellence-3in1-lemon-kapsulki-do-zmywarki-2x88-szt-051-zlszt-at-allegro-1411364",
-   "data": "2026-12-14T18:58Z",
-   "aprasymas": "74,99zł - Allegro      Darmowa dostawa i zwrot dla posiadaczy Allegro Smart!     Somat Excellence 3in1 Lemon Kapsułki do zmywarki 2x88 szt. za 89,99 zł, w..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "227° - Nintendo Switch 2 Mario Kart World Bundle",
-   "kaina_eur": 499.99,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.preisjaeger.at/deals/nintendo-switch-2-mario-kart-world-bundle-374452?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-2-mario-kart-world-bundle-374452",
-   "data": "2026-12-14T18:08Z",
-   "aprasymas": "499,99€ - MediaMarkt     Hallo! Da ich selber nach der Nintendo Switch 2 Mario Kart World Bundle gesucht habe und es nicht gefunden habe, habe ich es grad bei Mediamarkt Wien Mi..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "257° - [Hofer - nur Eisenstadt?] Kinder Schoko Riegel - 18 Stück Packung",
-   "kaina_eur": 2.99,
-   "parduotuve": "Hofer",
-   "nuoroda": "https://www.preisjaeger.at/deals/hofer-kinder-schoko-riegel-18-stuck-packung-374453?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hofer-kinder-schoko-riegel-18-stuck-packung-374453",
-   "data": "2026-12-14T17:47Z",
-   "aprasymas": "2,99€ - Hofer     Beim Hofer gibt es die Kinder Schoko Riegel - 18 Stück Packung um 2,99 szatt 5,29.  MHD: April 2027"
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "155° - Vivo X500 Pro Max 256GB moonlit black",
-   "kaina_eur": 1.249,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.preisjaeger.at/deals/vivo-x500-pro-max-256gb-moonlit-black-374438?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=vivo-x500-pro-max-256gb-moonlit-black-374438",
-   "data": "2026-12-14T15:01Z",
-   "aprasymas": "1.249€ - MediaMarkt     Hey PJ  Bei MediaMarkt bekommt ihr gerade das  Vivo X500 Pro Max 256GB moonlit black  für 1249€ inkl. Versand.  Preisvergleich start..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "232° - PS5 Disc Wolverine Bundle",
-   "kaina_eur": 675.0,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.preisjaeger.at/deals/ps5-disc-wolverine-bundle-374443?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps5-disc-wolverine-bundle-374443",
-   "data": "2026-12-14T14:48Z",
-   "aprasymas": "675€ - MediaMarkt     Wieder verfügbar!"
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "190° - Jura ONO Coffee Black EA (15505) um 82,32 € statt 123,34 € (−33 %)",
-   "kaina_eur": 82.32,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.preisjaeger.at/deals/jura-ono-coffee-black-ea-15505-um-8232-eur-statt-12334-eur-33-374434?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=jura-ono-coffee-black-ea-15505-um-8232-eur-statt-12334-eur-33-374434",
-   "data": "2026-12-14T14:43Z",
-   "aprasymas": "82,32€ - Amazon     Bei  Amazon.at  gibt's gerade die Jura ONO in Coffee Black um 82,32 € inklusive Paketsteuer, versandkostenfrei. ..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "205° - GOURMETMAXX 07880 elektrische Salz- und Pfeffermühle 2-tlg. mit LED-Licht",
-   "kaina_eur": 6.99,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.preisjaeger.at/deals/gourmetmaxx-07880-elektrische-salz-und-pfeffermuhle-2-tlg-mit-led-licht-374433?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gourmetmaxx-07880-elektrische-salz-und-pfeffermuhle-2-tlg-mit-led-licht-374433",
-   "data": "2026-12-14T13:26Z",
-   "aprasymas": "6,99€ - MediaMarkt     Die  GOURMETMAXX 07880 Salz- und Pfeffermühle 2-tlg. mit LED-Licht  gibt es aktuell um 6,99 Euro bei Mediamarkt.  <a href=\"https://geizha..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "276° - Rayman Legends Retold PS5 & Switch 2 Launch Edition",
-   "kaina_eur": 29.99,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.preisjaeger.at/deals/rayman-legends-retold-ps5-switch-2-374431?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=rayman-legends-retold-ps5-switch-2-374431",
-   "data": "2026-12-14T13:10Z",
-   "aprasymas": "29,99€ - MediaMarkt    Hallo! Aktuell gibts Rayman Legends Retold für die PS5 und Switch 2 für 29,99€.  Man kann auch einen mediamarkt punkte gutschein einlösen (5€/ab ..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "186° - Flexispot Hybrid Premium Matratze mit ergonomischem Design (BM3) 90x200cm (180x200cm für 279,98€",
-   "kaina_eur": 279.98,
-   "parduotuve": "Flexispot",
-   "nuoroda": "https://www.preisjaeger.at/deals/flexispot-hybrid-premium-matratze-mit-ergonomischem-design-bm3-90x200cm-180x200cm-fur-27998eur-374425?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=flexispot-hybrid-premium-matratze-mit-ergonomischem-design-bm3-90x200cm-180x200cm-fur-27998eur-374425",
-   "data": "2026-12-14T11:21Z",
-   "aprasymas": "139,99€ - Flexispot     Hey PJ  Bei Xlexispot bekommt ihr gerade die Hybrid Premium Matratze mit ergonomischem Design (BM3) für 139,99€ inkl. Versand. Nutzt dazu den Code <stro..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "203° - Silit Alicante Kochtopfset 6-teilig, Edelstahl, Glasdeckel (SiliTherm-Allherdboden, induktionsgeeignet, spülmaschinenfest)",
-   "kaina_eur": 55.0,
-   "parduotuve": "Möbelix",
-   "nuoroda": "https://www.preisjaeger.at/deals/silit-alicante-kochtopfset-6-teilig-edelstahl-glasdeckel-silitherm-allherdboden-induktionsgeeignet-spulmaschinenfest-374414?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=silit-alicante-kochtopfset-6-teilig-edelstahl-glasdeckel-silitherm-allherdboden-induktionsgeeignet-spulmaschinenfest-374414",
-   "data": "2026-12-14T11:11Z",
-   "aprasymas": "55€ - Möbelix     Ein klassisches Markentopfset zum halben Preis: Das Silit Alicante Kochtopfset mit 3 Töpfen und 3 Glasdeckeln kostet bei Möbelix gerade  55 € ..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "186° - Baseus VC2 Flex Ultra Magnetische Kfz-Handyhalterung",
-   "kaina_eur": 32.64,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.preisjaeger.at/deals/baseus-vc2-flex-ultra-magnetische-kfz-handyhalterung-374407?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=baseus-vc2-flex-ultra-magnetische-kfz-handyhalterung-374407",
-   "data": "2026-12-14T11:09Z",
-   "aprasymas": "32,64€ - Amazon     Diese hochwertige und kompakte MagSafe-Autohalterung bietet maximalen Komfort und Sicherheit während der Fahrt. Dank des extrem starken Magneten hält Ihr Sma..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "208° - UGREEN 20Gbps Festplatten Dockingstation,NVMe Dual Bay und Offline-Klonen",
-   "kaina_eur": 54.0,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.preisjaeger.at/deals/ugreen-20gbps-festplatten-dockingstationnvme-dual-bay-und-offline-klonen-374422?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ugreen-20gbps-festplatten-dockingstationnvme-dual-bay-und-offline-klonen-374422",
-   "data": "2026-12-14T11:07Z",
-   "aprasymas": "54€ - Amazon     Amazon Durchschnitt:  65,44€ + 2,40€ PS   Bewertungen  Info zu diesem Artikel</p..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "230° - Patriot P300 2 TB, SSD (PCIe 3.0 x4, NVMe 1.3, M.2 2280) bei Alternate",
-   "kaina_eur": 218.8,
-   "parduotuve": "Alternate",
-   "nuoroda": "https://www.preisjaeger.at/deals/patriot-p300-2-tb-ssd-pcie-30-x4-nvme-13-m2-2280-bei-alternate-374426?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=patriot-p300-2-tb-ssd-pcie-30-x4-nvme-13-m2-2280-bei-alternate-374426",
-   "data": "2026-12-14T11:05Z",
-   "aprasymas": "218,80€ - Alternate     Bei Alternate gibt es die  Patriot P300 2 TB, SSD (PCIe 3.0 x4, NVMe 1.3, M.2 2280) im Blitzangebot!  <a href=\"https://geizhals.at/patrio..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "179° - HOT WHEELS Infinite Rush (Switch 2) bei Pagro/Libro",
-   "kaina_eur": 29.99,
-   "parduotuve": "Pagro / Libro",
-   "nuoroda": "https://www.preisjaeger.at/deals/hot-wheels-infinite-rush-switch-2-bei-pagrolibro-374419?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hot-wheels-infinite-rush-switch-2-bei-pagrolibro-374419",
-   "data": "2026-12-14T10:45Z",
-   "aprasymas": "29,99€ - Pagro / Libro     Bei Pagro/Libro bekommt ihr aktuell das Spiel  HOT WHEELS™ Infinite Rush (Switch 2)  um 29,99 Euro:  <a href=\"https://geizhals.at/hot-whe..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "275° - Müller Haribo Sale",
-   "kaina_eur": 5.62,
-   "parduotuve": "Müller",
-   "nuoroda": "https://www.preisjaeger.at/deals/muller-haribo-sale-374420?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=muller-haribo-sale-374420",
-   "data": "2026-12-14T10:45Z",
-   "aprasymas": "5,62€ - Müller     Rechtzeitig vor Weihnachten sorgt Müller für einen Zuwachs beim Hüftgold (lol)  Sehr viele Haribo Produkte sind deutlich reduziert. Besonders bei Großpa..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "230° - Lenovo 240W USB-C einziehbares Ladekabel - 1,2m - 480Mbit/s (USB-2-Standard)",
-   "kaina_eur": 9.74,
-   "parduotuve": "Lenovo",
-   "nuoroda": "https://www.preisjaeger.at/deals/lenovo-240w-usb-c-einziehbares-ladekabel-374423?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lenovo-240w-usb-c-einziehbares-ladekabel-374423",
-   "data": "2026-12-14T10:43Z",
-   "aprasymas": "9,74€ - Lenovo     Hey PJ  Bei Lenovo bekommt ihr gerade das  Lenovo 240W USB-C einziehbares Ladekabel  für 9,74€ inkl. Versand.  Preisvergleich beginn..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "191° - AOC 24B2XD 24\" Monitor (Full HD IPS, 75 Hz, FreeSync, rahmenlos, VESA)",
-   "kaina_eur": 85.9,
-   "parduotuve": "Galaxus.at",
-   "nuoroda": "https://www.preisjaeger.at/deals/aoc-24b2xd-24-monitor-full-hd-ips-75-hz-freesync-rahmenlos-vesa-374415?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=aoc-24b2xd-24-monitor-full-hd-ips-75-hz-freesync-rahmenlos-vesa-374415",
-   "data": "2026-12-14T10:01Z",
-   "aprasymas": "85,90€ - Galaxus.at     Ein günstiger Büro- und Home-Office-Monitor: Der AOC 24B2 XD mit 23,8 Zoll kostet bei Galaxus gerade  85,90 € , der Versand ist gratis. Das IP..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "163° - P & B KARUSSELLWIPPE My First Indoor bei XXXLutz für Kinder ab 3 Jahren",
-   "kaina_eur": 49.95,
-   "parduotuve": "XXXLutz",
-   "nuoroda": "https://www.preisjaeger.at/deals/p-b-karussellwippe-my-first-indoor-bei-xxxlutz-fur-kinder-ab-3-jahren-374359?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=p-b-karussellwippe-my-first-indoor-bei-xxxlutz-fur-kinder-ab-3-jahren-374359",
-   "data": "2026-12-14T10:01Z",
-   "aprasymas": "49,95€ - XXXLutz     Bei XXXLutz bekommt ihr diese  P & B KARUSSELLWIPPE  um 49,9 Euro mit Versand. Bisheriger Verkaufspreis laut Tracker war 99 Euro. Keine Ab..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "193° - KitchenAid Classic Bratpfannen-Set bei iBood im Angebot",
-   "kaina_eur": 57.9,
-   "parduotuve": "iBOOD",
-   "nuoroda": "https://www.preisjaeger.at/deals/kitchenaid-classic-bratpfannen-set-bei-ibood-im-angebot-374385?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kitchenaid-classic-bratpfannen-set-bei-ibood-im-angebot-374385",
-   "data": "2026-12-14T10:00Z",
-   "aprasymas": "57,90€ - iBOOD     Bei iBood bekommt ihr das  KitchenAid Classic Bratpfannen-Set  um 57 Euro. <a href=\"https://geizhals.at/kitchenaid-cc005699-001-forged-hardene..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "102° - Vélo de Gravel Lapierre Crosshill CF 5.0 - Shimano GRX 820, Taille L ou XL, Bleu",
-   "kaina_eur": 1444.0,
-   "parduotuve": "Statera Bikes",
-   "nuoroda": "https://www.dealabs.com/bons-plans/velo-de-gravel-lapierre-crosshill-cf-50-shimano-grx-820-taille-xl-bleu-3484833?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=velo-de-gravel-lapierre-crosshill-cf-50-shimano-grx-820-taille-xl-bleu-3484833",
-   "data": "2026-12-13T18:59Z",
-   "aprasymas": "1 444€ - Statera Bikes     Vélo de gravel Lapierre Crosshill CF 5.0 en carbone, en taille XL et coloris bleu crépuscule, vendu par StateraBikes.  Le modèle est présenté comme un g..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "182° - Quiksilver - Everyday Volley 15\" Jam/Volley para Hombre",
-   "kaina_eur": 14.49,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/quiksilver-everyday-volley-15-jamvolley-para-hombre-2114779?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=quiksilver-everyday-volley-15-jamvolley-para-hombre-2114779",
-   "data": "2026-12-13T18:59Z",
-   "aprasymas": "14,49€ - Amazon    Bañador para hombre, disponible en otros colores y tallas  El  bañador Quiksilver Everyday Volley 15\"  para hombre es una opción versátil ..."
-  },
-  {
-   "salis": "AT",
-   "pavadinimas": "106° - [MediaMarkt] Dyson zu Festtagspreisen (z. B.: Dyson Airwrap HS08)",
-   "kaina_eur": 319.0,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.preisjaeger.at/deals/mediamarkt-dyson-zu-festtagspreisen-z-b-dyson-airwrap-hs08-374390?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mediamarkt-dyson-zu-festtagspreisen-z-b-dyson-airwrap-hs08-374390",
-   "data": "2026-12-13T18:57Z",
-   "aprasymas": "319€ - MediaMarkt     Bis zum 24.12.2026 gibt es bei MediaMarkt DYSON-Produkte zu \"Festtagspreisen\".  Beispiel:  <a href=\"https://www.mediamarkt.at/de/product/_dyson-air..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "210° - PS5 Gran Turismo 7",
-   "kaina_eur": 27.19,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/ps5-gran-turismo-7-2114983?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps5-gran-turismo-7-2114983",
-   "data": "2026-12-13T18:56Z",
-   "aprasymas": "27,19€ - MediaMarkt     Ya seas un corredor competitivo, un coleccionista, un perfeccionista, un diseñador, un fotógrafo o un entusiasta de los arcades, alimenta tu pasión por los c..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "208° - PS5 Rayman 30th Anniversary Edition",
-   "kaina_eur": 16.45,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/ps5-rayman-30th-anniversary-edition-2114987?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps5-rayman-30th-anniversary-edition-2114987",
-   "data": "2026-12-13T18:56Z",
-   "aprasymas": "16,45€ - MediaMarkt     Celebra el juego icónico que lanzó a Ubisoft a la escena global con una encantadora mezcla de humor, diversión, arte y jugabilidad desafiante. Rayman: 30th A..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "217° - Biurko SENSE7 NOJO LIGHT Ciemnobrązowe 120 cm x 60 cm z elektryczną regulacją wysokości",
-   "kaina_eur": 63.53,
-   "parduotuve": "Morele.net",
-   "nuoroda": "https://www.pepper.pl/promocje/biurko-sense7-nojo-light-ciemnobrazowe-120-cm-x-60-cm-1414509?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=biurko-sense7-nojo-light-ciemnobrazowe-120-cm-x-60-cm-1414509",
-   "data": "2026-12-13T18:55Z",
-   "aprasymas": "270zł - Morele.net    Kompaktowe, minimalistyczne biurko Sense7 Nojo Light w kolorze ciemnobrązowym (ciemny orzech/rustykalny brąz) na czarnym, stalowym stelażu. Dobra budżetowa opcj..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "201° - PS5 Ghost of Tsushima (Director's Cut)",
-   "kaina_eur": 27.19,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/ps5-ghost-of-tsushima-directors-cut-2114980?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps5-ghost-of-tsushima-directors-cut-2114980",
-   "data": "2026-12-13T18:55Z",
-   "aprasymas": "27,19€ - MediaMarkt        Especificaciones del producto:       Juego para PS5"
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "246° - PS4 God Of War Hits",
-   "kaina_eur": 8.26,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/ps4-god-of-war-hits-2114976?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps4-god-of-war-hits-2114976",
-   "data": "2026-12-13T18:54Z",
-   "aprasymas": "8,26€ - MediaMarkt    Vuelve el héroe más icónico de PlayStation de la historia, PS4 God Of War en edición Hits. La motivación de Kratos ha dejado de ser la venganza. Ahora quiere to..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "180° - Cámara Nintendo Switch 2 - Nintendo Switch 2, USB-C, Lente gran angular, Sensor imagen alta sensibilidad, Negro",
-   "kaina_eur": 16.45,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/camara-nintendo-switch-2-nintendo-switch-2-usb-c-lente-gran-angular-sensor-imagen-alta-sensibilidad-negro-2114917?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=camara-nintendo-switch-2-nintendo-switch-2-usb-c-lente-gran-angular-sensor-imagen-alta-sensibilidad-negro-2114917",
-   "data": "2026-12-13T18:53Z",
-   "aprasymas": "16,45€ - MediaMarkt     Una cámara USB-C creada expresamente para Nintendo Switch 2.   Conecta con tus amigos   Independientemente del modo en que juegues (..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "186° - PS5 Battlefield 6",
-   "kaina_eur": 19.75,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/ps5-battlefield-6-2114940?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps5-battlefield-6-2114940",
-   "data": "2026-12-13T18:53Z",
-   "aprasymas": "19,75€ - MediaMarkt    La experiencia bélica definitiva. Lucha en intensos combates de infantería, atraviesa los cielos en combate aéreo, destruye tu entorno y consigue una ventaja es..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "186° - Safta EL GANSO ECLIPSE - Mochila para Portátil 15.6\" y USB",
-   "kaina_eur": 19.39,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/safta-el-ganso-eclipse-mochila-para-portatil-156-y-usb-2114262?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=safta-el-ganso-eclipse-mochila-para-portatil-156-y-usb-2114262",
-   "data": "2026-12-13T18:52Z",
-   "aprasymas": "19,39€ - Amazon       GARANTÍA Y CALIDAD: EL GANSO ECLIPSE Oficial mochila para portátil con 2 años de garantía      DISEÑO ÚNICO: Confeccionada con un ..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "189° - Londo Sleeve Bag en Cuero para iPad y iPad Pro, Funda Protectora Elegante y Resistente para Tablet",
-   "kaina_eur": 8.93,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/londo-sleeve-bag-en-cuero-para-ipad-y-ipad-pro-funda-protectora-elegante-y-resistente-para-tablet-2114270?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=londo-sleeve-bag-en-cuero-para-ipad-y-ipad-pro-funda-protectora-elegante-y-resistente-para-tablet-2114270",
-   "data": "2026-12-13T18:52Z",
-   "aprasymas": "8,93€ - Amazon       COMPATIBILIDAD CON MODELOS – Diseñada para las últimas generaciones de iPad, incluyendo iPad Pro 11, iPad Air y iPad (9ª-10ª gen.). También ideal par..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "219° - PS4 Uncharted Collection Hits",
-   "kaina_eur": 8.26,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/ps4-uncharted-collection-hits-2114943?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps4-uncharted-collection-hits-2114943",
-   "data": "2026-12-13T18:51Z",
-   "aprasymas": "8,26€ - MediaMarkt     Disfruta de una de las series de juegos más admiradas siguiendo los pasos de Nathan Drake en una peligrosa aventura por todo el globo que, partiendo de unos ..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "114° - 8€ de réduction + Livraison à domicile offerte dès 60€ d'achat (via carte fidélité Picard&Nous)",
-   "kaina_eur": 8.0,
-   "parduotuve": "Picard",
-   "nuoroda": "https://www.dealabs.com/codes-promo/picard-8eur-de-reduction-livraison-a-domicile-offerte-des-60eur-dachat-via-carte-fidelite-picardnous-3484732?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=picard-8eur-de-reduction-livraison-a-domicile-offerte-des-60eur-dachat-via-carte-fidelite-picardnous-3484732",
-   "data": "2026-12-13T18:50Z",
-   "aprasymas": "Picard     Offre intéressante chez Picard pour faire le plein avant les fêtes ! ❄️  Bénéficiez de  8€ de remise immédiate  ainsi que des  fr..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "254° - Orbegozo TRL 560, Termo para líquidos, 500 ml de Capacidad, tapón con pulsador dosificador, Acero Inoxidable, Mantiene Caliente 12 Horas",
-   "kaina_eur": 6.9,
-   "parduotuve": "Amazon",
-   "nuoroda": "https://www.chollometro.com/ofertas/orbegozo-trl-560-termo-para-liquidos-500-ml-de-capacidad-tapon-con-pulsador-dosificador-acero-inoxidable-mantiene-caliente-12-horas-2109040?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=orbegozo-trl-560-termo-para-liquidos-500-ml-de-capacidad-tapon-con-pulsador-dosificador-acero-inoxidable-mantiene-caliente-12-horas-2109040",
-   "data": "2026-12-13T18:50Z",
-   "aprasymas": "6,90€ - Amazon     ✨ Lo más destacado  • Tapón dosificador para servir sin derrames accidentales • Tamaño compacto de 500 ml, ideal para llevar en bolso o mochila<br ..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "122° - Kit en sachet Lego",
-   "kaina_eur": 2.99,
-   "parduotuve": "Action",
-   "nuoroda": "https://www.dealabs.com/bons-plans/kkt-en-sachet-lego-3485175?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kkt-en-sachet-lego-3485175",
-   "data": "2026-12-13T18:49Z",
-   "aprasymas": "2,99€ - Action    2.99€ a Action -> entre parenthèse prix sur amazon  LEGO City Pilote de Karting – 30719 (9.79€) LEGO Creator 3 en 1 Chat Orange – 30714 (7.84€..."
-  },
-  {
-   "salis": "PL",
-   "pavadinimas": "257° - Raczki do butów turystycznych z 26 zębami",
-   "kaina_eur": 11.76,
-   "parduotuve": "Amazon.pl",
-   "nuoroda": "https://www.pepper.pl/promocje/raki-do-butow-turystycznych-26-zebami-1414390?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=raki-do-butow-turystycznych-26-zebami-1414390",
-   "data": "2026-12-13T18:48Z",
-   "aprasymas": "49,99zł - Amazon.pl    MarkaKORVORIA MateriałStal manganowa KolorCzarny Waga produktu440 g    Raczki do butów turystycznych  marki KORVORI..."
-  },
-  {
-   "salis": "ES",
-   "pavadinimas": "204° - Dragon Quest VII: Reimagined switch/ps5/switch 2",
-   "kaina_eur": 28.84,
-   "parduotuve": "MediaMarkt",
-   "nuoroda": "https://www.chollometro.com/ofertas/dragon-quest-vii-reimagined-switchps5switch-2-2114882?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dragon-quest-vii-reimagined-switchps5switch-2-2114882",
-   "data": "2026-12-13T18:48Z",
-   "aprasymas": "28,84€ - MediaMarkt     enlace ps5 Dragon Quest VII: Reimagined :  h..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "121° - Dégrippant multifonction WD-40 - 180 ml",
-   "kaina_eur": 3.49,
-   "parduotuve": "Lidl",
-   "nuoroda": "https://www.dealabs.com/bons-plans/degrippant-multifonction-wd-40-180-ml-3485172?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=degrippant-multifonction-wd-40-180-ml-3485172",
-   "data": "2026-12-13T18:47Z",
-   "aprasymas": "3,49€ - Lidl     Bon prix pour ce produit qu'on ne présente plus. Disponibles chez Lidl a partir du jeudi 17/12  Permet de faciliter le mouvement des pièces mobiles tout..."
-  },
-  {
-   "salis": "FR",
-   "pavadinimas": "131° - SSD Externe Portable Lenovo PS6S - 2 To (Vendeur Tiers Darty)",
-   "kaina_eur": 169.99,
-   "parduotuve": "Cdiscount",
-   "nuoroda": "https://www.dealabs.com/bons-plans/ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154",
-   "data": "2026-12-13T18:46Z",
-   "aprasymas": "169,99€ - Cdiscount     Vendu par Darty   Lenovo PS6S Portable SSD 2 To – GXB1T57738    Marque : Lenovo    Modèle : PS6S Portable SSD    Réfé..."
   }
  ]
 }

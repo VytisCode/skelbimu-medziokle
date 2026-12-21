@@ -1,70 +1,7 @@
 {
- "atnaujinta": "2026-12-17T07:00Z",
- "pastaba": "12-17: peržiūrėta ~280 ES akcijų (12-14–12-16). Atmesta: Kindle Paperwhite 2024 160 € vs varle 200 € (nuostolis). Proxy neveikia (401), mydealz DE nerenkamas.",
- "progos": [
-  {
-   "preke": "Flipper Zero (multi-įrankis RFID/NFC/IR)",
-   "busena": "tikrinti",
-   "balas": 7,
-   "pirkimas": {
-    "parduotuve": "Amazon (per preisjaeger.at)",
-    "salis": "AT/DE",
-    "kaina": 155.83,
-    "siuntimas_lt": 6,
-    "siuntimas_pastaba": "prielaida ~6 €; patikrink Amazon domeną ir ar siunčia į LT",
-    "nuoroda": "https://www.preisjaeger.at/deals/flipper-zero-tragbares-multi-tool-vollstandig-open-source-rfid-nfc-reader-infrarot-fernbedienung-und-wireless-signal-explorer-374542",
-    "kaina_orig": "Amazon vidurkis 182,90 €"
-   },
-   "lt": [
-    {
-     "saltinis": "Varle.lt",
-     "kaina": 257.99,
-     "nuoroda": "https://www.varle.lt/atviro-kodo-elektronika/flipper-zero-basic-daugiafunkcis-bluetoothrfidrfirgpio1-wire--24874296.html"
-    },
-    {
-     "saltinis": "Improveit.lt (per varle)",
-     "kaina": 323.73,
-     "nuoroda": "https://www.varle.lt/atviro-kodo-elektronika/flipper-zero-basic-daugiafunkcis-bluetoothrfidrfirgpio1-wire--24874296.html"
-    }
-   ],
-   "pardavimo_kaina": 219,
-   "pelnas": 43,
-   "roi": 27,
-   "kodel": "LT kaina 258–324 €, Amazon 156 €. Nišinė, bet paklausi prekė, LT pasiūla menka.",
-   "rizika": "Siuntimas į LT nepatvirtintas. Nišinė prekė – Vinted pirkėjų mažiau, gali parduoti lėtai."
-  },
-  {
-   "preke": "Ray-Ban Meta Gen 2 Headliner išmanieji akiniai",
-   "busena": "tikrinti",
-   "balas": 6,
-   "pirkimas": {
-    "parduotuve": "Amazon.it (per dealabs)",
-    "salis": "IT",
-    "kaina": 220.33,
-    "siuntimas_lt": 8,
-    "siuntimas_pastaba": "prielaida ~8 €; patikrink, ar Amazon.it siunčia į LT",
-    "nuoroda": "https://www.dealabs.com/bons-plans/ray-ban-meta-gen-2-headliner-lunettes-connectees-ia-camera-12-mp-video-3k-ultra-hd-commande-vocale-batterie-8h-3486692",
-    "kaina_orig": ""
-   },
-   "lt": [
-    {
-     "saltinis": "Varle.lt – Wayfarer Gen 2 (didelis)",
-     "kaina": 449.03,
-     "nuoroda": "https://www.varle.lt/ismanieji-akiniai/"
-    },
-    {
-     "saltinis": "Varle.lt – Wayfarer Gen 2 (standartinis)",
-     "kaina": 509.99,
-     "nuoroda": "https://www.varle.lt/ismanieji-akiniai/"
-    }
-   ],
-   "pardavimo_kaina": 382,
-   "pelnas": 131,
-   "roi": 57,
-   "kodel": "Dar pigiau nei 12-10 (220 € vs 264 €). LT Gen 2 – nuo 449 €.",
-   "rizika": "LT palyginimas – Wayfarer, ne Headliner (Headliner LT nėra). Tik vienas LT pardavėjas. Brangus daiktas – Vinted gali parduoti lėtai."
-  }
- ],
+ "atnaujinta": "2026-12-21T07:00Z",
+ "pastaba": "12-21: peržiūrėta 300 ES akcijų (12-17–12-20). Atmesta dėl maržos: Sony WF-1000XM5 130 € (Darty) vs Elesen 180 € (pelnas ~4 €); Sony WH-1000XM6 272 € vs Elesen 340 € (nuostolis); Logitech MX Mechanical 103 € vs varle 144 € (pelnas ~4 €); AirPods Pro 3 190 € vs varle 229 €. Flipper Zero ir Ray-Ban Meta (12-15/16) išimti – pasenę. Proxy neveikia (401), mydealz DE nerenkamas.",
+ "progos": [],
  "asmeniniai": [
   {
    "preke": "Yamaha XJ6 Naked vėjo stiklas (skaidrus/tamsintas)",
@@ -75,7 +12,7 @@
     "kaina": 50,
     "nuoroda": "https://www.kleinanzeigen.de/s-anzeige/yamaha-xj6-fz8-windschild/3498934372-306-5326"
    },
-   "pastaba": "12-17: naujų ≤50 € radinių nėra. Kandidatas lieka: Kleinanzeigen 50 € + siuntimas, tinkamumas XJ6 N nepatvirtintas."
+   "pastaba": "12-21: naujų ≤50 € radinių nėra. Kandidatas lieka: Kleinanzeigen 50 € + siuntimas, tinkamumas XJ6 N nepatvirtintas."
   }
  ]
 }
